@@ -78,6 +78,7 @@
 <!-- VT:START -->
 | Версия | Файл | Результат | Проверено | SHA-256 |
 |---|---|---|---|---|
+| [**1.58.0**](https://www.virustotal.com/gui/file/6c4dc1087ead265a1d760e74a668b6c6e8a8af749588b0cf15325d7dbdb79252) | `update.zip` | ✅ чисто (0/65) | 2026-11-29 09:03 UTC | `6c4dc1087ead265a…` |
 | [**1.57.0**](https://www.virustotal.com/gui/file/3c4ae77db71a1d3c187244dae4665e4e5cbf57b16e171c1bb0b4f954c392db94) | `update.zip` | ✅ чисто (0/65) | 2026-11-29 04:04 UTC | `3c4ae77db71a1d3c…` |
 | [**1.56.0**](https://www.virustotal.com/gui/file/d353199ac6a16d97c4d816c621fd6070553796f77fc5bca05f5bed9777813a32) | `update.zip` | ✅ чисто (0/64) | 2026-11-28 03:14 UTC | `d353199ac6a16d97…` |
 | [**1.55.0**](https://www.virustotal.com/gui/file/61c25c4b63cc32a9a4c8c8ecbb36ae079d5a3a4b3e0a2d5398a160dcabfa6dee) | `update.zip` | ✅ чисто (0/64) | 2026-11-27 07:38 UTC | `61c25c4b63cc32a9…` |
