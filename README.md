@@ -205,36 +205,63 @@ BusVoice проверяет обновления, скачивает пакет 
 
 > Единичные срабатывания малоизвестных антивирусов на упакованные программы (в том числе на Python-приложения) бывают ложными.
 
-## 🧭 Первый запуск — начните с простого
-
-BusVoice не требует сложной установки. Подготовьте программу один раз — и можно отправляться на маршрут.
+## 🚌 Начните пользоваться BusVoice
 
 <div align="center">
 
-<sub>**01 — Скачайте**</sub>
+### Ваша поездка начинается здесь
 
-[![Скачать последнюю версию](https://img.shields.io/badge/СКАЧАТЬ_BUSVOICE-17A398?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/THEIGOREK/BusVoice/releases/latest/download/BusVoice_Portable.zip)
+Скачайте программу, подготовьте маршрут — и пользуйтесь автоинформатором в openOMSI.
 
-<sub>**02 — Распакуйте архив**</sub>
+[![Скачать BusVoice](https://img.shields.io/badge/⬇_СКАЧАТЬ_BUSVOICE-17A398?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/THEIGOREK/BusVoice/releases/latest/download/BusVoice_Portable.zip)
 
-Создайте отдельную папку для BusVoice и распакуйте в неё все файлы из архива.
-
-<sub>**03 — Запустите программу**</sub>
-
-Откройте **BusVoice.exe**. Дополнительная установка Python не нужна — всё необходимое уже включено.
+<sub>Портативная версия · без установщика</sub>
 
 </div>
 
-### 🚌 Подготовьте свой рейс
+---
 
-1. **Выберите данные маршрута.** Используйте свою карту и маршрут, добавьте список остановок или импортируйте поддерживаемые данные.
-2. **Настройте объявления.** Подберите голос или добавьте аудиофайлы остановок.
-3. **Проверьте звук.** Убедитесь, что объявления и музыка звучат так, как вам удобно.
-4. **Отправляйтесь в openOMSI.** Для автоматических объявлений используйте автоматический режим и плагин BusVoice.
+### 01 · Скачайте и запустите
 
-> **Совет:** начните с одного короткого маршрута. Так проще проверить порядок остановок и громкость до полноценной поездки.
+<div align="center">
+<img src="docs/img/shot_pult.png" alt="Главное окно BusVoice" width="88%">
+</div>
 
-[⬇ Скачать BusVoice](https://github.com/THEIGOREK/BusVoice/releases/latest) · [🐞 Сообщить об ошибке](https://github.com/THEIGOREK/BusVoice/issues/new/choose)
+Скачайте архив по кнопке выше, распакуйте его в отдельную папку и откройте **BusVoice.exe**.
+
+### 02 · Подготовьте маршрут
+
+<div align="center">
+<img src="docs/img/shot_maps.png" alt="Карты и маршруты BusVoice" width="88%">
+</div>
+
+Выберите карту и маршрут, добавьте остановки или используйте поддерживаемые данные маршрута.
+
+### 03 · Настройте объявления
+
+<div align="center">
+<img src="docs/img/shot_files.png" alt="Настройка озвучки и файлов BusVoice" width="88%">
+</div>
+
+Подберите голос для объявлений или добавьте аудиофайлы остановок. Проверьте, что всё звучит так, как вам нравится.
+
+### 04 · Управляйте во время поездки
+
+<div align="center">
+<img src="docs/img/shot_hotkeys.png" alt="Горячие клавиши BusVoice" width="88%">
+</div>
+
+Запускайте openOMSI и пользуйтесь управлением BusVoice во время рейса. Для автоматических объявлений используйте автоматический режим и плагин BusVoice.
+
+<div align="center">
+
+**Готовы в путь?**
+
+[![Скачать последнюю версию](https://img.shields.io/badge/СКАЧАТЬ_ПОСЛЕДНЮЮ_ВЕРСИЮ-17A398?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/THEIGOREK/BusVoice/releases/latest)
+
+[Сообщить об ошибке](https://github.com/THEIGOREK/BusVoice/issues/new/choose)
+
+</div>
 
 ---
 
