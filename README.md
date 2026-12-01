@@ -25,7 +25,7 @@
 > Программа объявляет остановки, озвучивает названия голосом, управляет музыкой и умеет работать автоматически в openOMSI.
 
 <div align="center">
-<img src="docs/img/shot_pult.png" alt="Интерфейс пульта BusVoice" width="92%">
+<img src="docs/img/unique/ru-hero-panel.svg" alt="Пульт BusVoice" width="92%">
 </div>
 
 ## ✨ Почему BusVoice?
@@ -65,22 +65,22 @@ BusVoice проверяет обновления, скачивает пакет 
 ## 👀 Посмотрите, как это выглядит
 
 <div align="center">
-<img src="docs/img/shot_maps.png" alt="Карты и маршруты" width="48%">
-<img src="docs/img/shot_files.png" alt="Настройка озвучки" width="48%">
-<img src="docs/img/shot_hotkeys.png" alt="Горячие клавиши" width="48%">
+<img src="docs/img/unique/ru-gallery-routes.svg" alt="Карты и маршруты" width="48%">
+<img src="docs/img/unique/ru-gallery-voice.svg" alt="Настройка озвучки" width="48%">
+<img src="docs/img/unique/ru-gallery-hotkeys.svg" alt="Горячие клавиши" width="48%">
 </div>
 
 ---
 
 ## ✨ Что это
 
-<div align="center"><img src="docs/img/features-overview.svg" alt="Возможности BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-overview.svg" alt="Возможности BusVoice" width="100%"></div>
 
 
 **BusVoice** объявляет остановки в автобусе так, как это делает настоящий информатор: сигнал → «Следующая остановка» → название. Программа работает поверх игры, понимает готовые озвучки (MP3 и десятки других форматов) и умеет сама озвучивать названия голосом, если файла нет. Для **openOMSI** есть авто-режим: остановки объявляются сами, без нажатия клавиш.
 
 <div align="center">
-<img src="docs/img/shot_pult.png" alt="Пульт BusVoice" width="85%">
+<img src="docs/img/unique/ru-install-detail.svg" alt="Пульт BusVoice" width="85%">
 </div>
 
 ## Счётчик «онлайн»
@@ -131,7 +131,7 @@ BusVoice проверяет обновления, скачивает пакет 
 Никакого установщика — скачиваете архив, распаковываете и сразу играете. Внутри уже всё нужное, включая свой Python.
 
 <div align="center">
-<img src="docs/img/install_steps.png" alt="Установка BusVoice: скачать архив, перетащить файлы в папку, открыть BusVoice.exe" width="100%">
+<img src="docs/img/unique/ru-install-detail.svg" alt="Установка BusVoice: скачать архив, перетащить файлы в папку, открыть BusVoice.exe" width="100%">
 </div>
 
 1. Скачайте **[BusVoice_Portable.zip](https://github.com/THEIGOREK/BusVoice/releases/latest/download/BusVoice_Portable.zip)**.
@@ -307,12 +307,12 @@ BusVoice проверяет обновления, скачивает пакет 
 <details>
 <summary><b>Антивирус ругается на BusVoice.exe внутри архива</b></summary>
 
-<div align="center"><img src="docs/img/security-guide.svg" alt="Проверка безопасности BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-faq-security.svg" alt="Проверка безопасности BusVoice" width="100%"></div>
 
 Это **ложное срабатывание**: `BusVoice.exe` не подписан платным сертификатом, а такие непромышленные программы часто блокируют браузеры и некоторые антивирусы — особенно те, что запускают другие программы (а BusVoice.exe запускает свой Python). Отчёты проверки лежат в разделе «🛡 Проверка на вирусы» выше, файл можно проверить и самостоятельно на [VirusTotal](https://www.virustotal.com/).
 
 <div align="center">
-<img src="docs/img/smartscreen_steps.png" alt="Windows SmartScreen: нажмите «Подробнее», затем «Выполнить в любом случае»" width="100%">
+<img src="docs/img/unique/ru-smartscreen.svg" alt="Windows SmartScreen: нажмите «Подробнее», затем «Выполнить в любом случае»" width="100%">
 </div>
 
 **Если Chrome / Edge блокирует скачивание архива:** откройте список загрузок (Ctrl+J) → нажмите **«⋮» / «…» у файла → «Сохранить»** (в Edge — «Сохранить» → «Всё равно сохранить»).
@@ -323,7 +323,7 @@ BusVoice проверяет обновления, скачивает пакет 
 <details>
 <summary><b>Остановки звучат без MP3 — как это работает?</b></summary>
 
-<div align="center"><img src="docs/img/features-overview.svg" alt="Голосовые объявления BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-faq-voice.svg" alt="Голосовые объявления BusVoice" width="100%"></div>
 
 Если для остановки нет файла, её озвучивает нейроголос Microsoft, выбранный в «Настройках → Голос озвучки». При первой озвучке фразы нужен интернет, потом она хранится на диске. Файл остановки (имя файла = название остановки) всегда в приоритете.
 </details>
@@ -331,7 +331,7 @@ BusVoice проверяет обновления, скачивает пакет 
 <details>
 <summary><b>Как работает авто-режим?</b></summary>
 
-<div align="center"><img src="docs/img/shot_pult.png" alt="BusVoice в работе" width="85%"></div>
+<div align="center"><img src="docs/img/unique/ru-faq-auto.svg" alt="BusVoice в работе" width="85%"></div>
 
 Плагин для openOMSI устанавливается вместе с программой. Выберите рейс с расписанием в игре — BusVoice сам определит прибытие и отъезд. Горячие клавиши работают и без плагина.
 </details>
@@ -339,7 +339,7 @@ BusVoice проверяет обновления, скачивает пакет 
 <details>
 <summary><b>Как обновляется программа?</b></summary>
 
-<div align="center"><img src="docs/img/security-guide.svg" alt="Проверка и обновление BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-faq-update.svg" alt="Проверка и обновление BusVoice" width="100%"></div>
 
 При запуске BusVoice сам проверяет обновления, скачивает их, сверяет контрольную сумму и показывает, что изменилось. Кнопка **«⟳ Обновить»** проверяет версию вручную.
 </details>
@@ -410,7 +410,7 @@ Stop announcements · neural voices · music & radio · automatic mode
 > It announces stops, speaks stop names, manages music and can operate automatically in openOMSI.
 
 <div align="center">
-<img src="docs/img/shot_pult.png" alt="BusVoice main control panel" width="92%">
+<img src="docs/img/unique/en-hero-panel.svg" alt="BusVoice main control panel" width="92%">
 </div>
 
 ## ✨ Why BusVoice?
@@ -449,9 +449,9 @@ BusVoice checks for new versions, downloads updates and verifies their checksums
 ## 👀 See BusVoice in action
 
 <div align="center">
-<img src="docs/img/shot_maps.png" alt="Maps and routes" width="48%">
-<img src="docs/img/shot_files.png" alt="Voice and audio settings" width="48%">
-<img src="docs/img/shot_hotkeys.png" alt="Keyboard shortcuts" width="48%">
+<img src="docs/img/unique/en-gallery-routes.svg" alt="Maps and routes" width="48%">
+<img src="docs/img/unique/en-gallery-voice.svg" alt="Voice and audio settings" width="48%">
+<img src="docs/img/unique/en-gallery-hotkeys.svg" alt="Keyboard shortcuts" width="48%">
 </div>
 
 ---
@@ -463,7 +463,7 @@ BusVoice checks for new versions, downloads updates and verifies their checksums
 **BusVoice** announces bus stops just like a real passenger information system: signal → “Next stop” → stop name. It runs alongside the game, supports ready-made audio files (MP3 and many other formats), and can speak stop names when no recording is available. For **openOMSI**, automatic mode announces stops without pressing any keys.
 
 <div align="center">
-<img src="docs/img/shot_pult.png" alt="BusVoice control panel" width="85%">
+<img src="docs/img/unique/en-overview.svg" alt="BusVoice control panel" width="85%">
 </div>
 
 ## 🌐 Live user counter
@@ -586,7 +586,7 @@ You can change any shortcut in **Settings**. If shortcuts do not work in-game, t
 This may be a **false positive**: `BusVoice.exe` is not signed with a paid certificate, and some browsers or antivirus products flag unsigned applications — especially apps that launch their own Python runtime. Reports are available in the **VirusTotal** section above. You can also scan the file yourself at [VirusTotal](https://www.virustotal.com/).
 
 <div align="center">
-<img src="docs/img/smartscreen_steps.png" alt="Windows SmartScreen instructions" width="100%">
+<img src="docs/img/unique/en-smartscreen.svg" alt="Windows SmartScreen instructions" width="100%">
 </div>
 
 **If Chrome / Edge blocks the archive:** open Downloads (Ctrl+J), click **⋮ / …** next to the file and choose **Keep** (in Edge: **Keep** → **Keep anyway**).
@@ -597,7 +597,7 @@ This may be a **false positive**: `BusVoice.exe` is not signed with a paid certi
 <details>
 <summary><b>How can stops be announced without MP3 files?</b></summary>
 
-<div align="center"><img src="docs/img/features-overview.svg" alt="BusVoice voice announcements" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-faq-voice.svg" alt="BusVoice voice announcements" width="100%"></div>
 
 If an audio file is not available for a stop, a Microsoft neural voice speaks its name. Choose the voice in **Settings → Voice**. An internet connection is required the first time a phrase is generated; it is then cached on disk. A matching stop audio file (the filename must match the stop name) always takes priority.
 </details>
@@ -605,7 +605,7 @@ If an audio file is not available for a stop, a Microsoft neural voice speaks it
 <details>
 <summary><b>How does automatic mode work?</b></summary>
 
-<div align="center"><img src="docs/img/shot_pult.png" alt="BusVoice running" width="85%"></div>
+<div align="center"><img src="docs/img/unique/en-faq-auto.svg" alt="BusVoice running" width="85%"></div>
 
 The openOMSI plugin is installed with the program. Select a scheduled trip in the game — BusVoice detects arrivals and departures automatically. Hotkeys also work without the plugin.
 </details>
