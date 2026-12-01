@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/img/features-overview.svg" alt="BusVoice — автоинформатор остановок для openOMSI" width="100%">
+<img src="docs/img/unique/ru-cover.svg" alt="BusVoice — автоинформатор остановок для openOMSI" width="100%">
 
 # 🚌 BusVoice
 
@@ -30,7 +30,7 @@
 
 ## ✨ Почему BusVoice?
 
-<div align="center"><img src="docs/img/features-overview.svg" alt="Возможности BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-why.svg" alt="Почему BusVoice" width="100%"></div>
 
 
 <table>
@@ -85,28 +85,28 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## Счётчик «онлайн»
 
-<div align="center"><img src="docs/img/online-features.svg" alt="Онлайн-возможности BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-online.svg" alt="Счётчик онлайн" width="100%"></div>
 
 
 Справа вверху показывается, сколько человек пользуется BusVoice прямо сейчас. Для этого программа раз в ~25 секунд отправляет в публичный MQTT-брокер случайный анонимный код (без имени, IP-адреса и путей) и номер версии. Данные нигде не сохраняются.
 
 ## Игра по сети
 
-<div align="center"><img src="docs/img/online-features.svg" alt="Игра по сети BusVoiceNet" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-multiplayer.svg" alt="Игра по сети BusVoiceNet" width="100%"></div>
 
 
 В openOMSI LAN игроки с BusVoice слышат друг друга: объявления остановок и музыку (ссылка/радио) соседнего автобуса. Плагин BusVoiceNet ставится автоматически, настройки в игре — `Ctrl+Alt+B`. Звук объёмный (3D): внутри чужого автобуса музыку и объявления слышно нормально, снаружи — тихо и только рядом с автобусом.
 
 ## Реальная погода
 
-<div align="center"><img src="docs/img/online-features.svg" alt="Реальная погода в BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-weather.svg" alt="Реальная погода в BusVoice" width="100%"></div>
 
 
 В настройках BusVoice: галочка «Реальная погода», режим «Авто» (ближайший к карте аэропорт) или выбор города вручную из списка аэропортов мира (ICAO, ~10 000 кодов). Список можно обновить из интернета; если вашего города нет — впишите код ICAO. BusVoice записывает `metar_sync` и `metar_station` в настройки openOMSI (`~/.openomsi/launcher.json`), погода применяется при следующем запуске игры.
 
 ## 🎯 Возможности
 
-<div align="center"><img src="docs/img/features-overview.svg" alt="Основные возможности BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-features.svg" alt="Основные возможности BusVoice" width="100%"></div>
 
 
 | | |
@@ -125,7 +125,7 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## 📥 Установка
 
-<div align="center"><img src="docs/img/install_steps.png" alt="Этапы установки BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-install.svg" alt="Этапы установки BusVoice" width="100%"></div>
 
 
 Никакого установщика — скачиваете архив, распаковываете и сразу играете. Внутри уже всё нужное, включая свой Python.
@@ -142,7 +142,7 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## 🛡 Проверка на вирусы
 
-<div align="center"><img src="docs/img/security-guide.svg" alt="Как проверяется архив BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-security.svg" alt="Проверка безопасности BusVoice" width="100%"></div>
 
 
 Каждая версия BusVoice — и файл обновления, и установщик — автоматически отправляется на **[VirusTotal](https://www.virustotal.com)** (70+ антивирусных движков) прямо из GitHub Actions ([код](.github/scripts/vt_scan.py)), без участия автора. Нажмите на версию, чтобы открыть отчёт VirusTotal и сверить хеш SHA-256 со своим файлом.
@@ -240,7 +240,7 @@ BusVoice проверяет обновления, скачивает пакет 
 ### 01 · Скачайте и запустите
 
 <div align="center">
-<img src="docs/img/shot_pult.png" alt="Главное окно BusVoice" width="88%">
+<img src="docs/img/unique/ru-start-download.svg" alt="Скачать и запустить BusVoice" width="88%">
 </div>
 
 Скачайте архив по кнопке выше, распакуйте его в отдельную папку и откройте **BusVoice.exe**.
@@ -248,7 +248,7 @@ BusVoice проверяет обновления, скачивает пакет 
 ### 02 · Подготовьте маршрут
 
 <div align="center">
-<img src="docs/img/shot_maps.png" alt="Карты и маршруты BusVoice" width="88%">
+<img src="docs/img/unique/ru-start-route.svg" alt="Подготовка маршрута" width="88%">
 </div>
 
 Выберите карту и маршрут, добавьте остановки или используйте поддерживаемые данные маршрута.
@@ -256,7 +256,7 @@ BusVoice проверяет обновления, скачивает пакет 
 ### 03 · Настройте объявления
 
 <div align="center">
-<img src="docs/img/shot_files.png" alt="Настройка озвучки и файлов BusVoice" width="88%">
+<img src="docs/img/unique/ru-start-voice.svg" alt="Настройка объявлений" width="88%">
 </div>
 
 Подберите голос для объявлений или добавьте аудиофайлы остановок. Проверьте, что всё звучит так, как вам нравится.
@@ -264,7 +264,7 @@ BusVoice проверяет обновления, скачивает пакет 
 ### 04 · Управляйте во время поездки
 
 <div align="center">
-<img src="docs/img/shot_hotkeys.png" alt="Горячие клавиши BusVoice" width="88%">
+<img src="docs/img/unique/ru-start-drive.svg" alt="Управление во время поездки" width="88%">
 </div>
 
 Запускайте openOMSI и пользуйтесь управлением BusVoice во время рейса. Для автоматических объявлений используйте автоматический режим и плагин BusVoice.
@@ -283,7 +283,7 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## ⌨️ Горячие клавиши по умолчанию
 
-<div align="center"><img src="docs/img/hotkeys-guide.svg" alt="Подсказка по горячим клавишам BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-hotkeys.svg" alt="Горячие клавиши BusVoice" width="100%"></div>
 
 
 | Действие | Клавиши |
@@ -301,7 +301,7 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## ❓ Частые вопросы
 
-<div align="center"><img src="docs/img/security-guide.svg" alt="Помощь и безопасность BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-faq.svg" alt="Частые вопросы BusVoice" width="100%"></div>
 
 
 <details>
@@ -352,7 +352,7 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## 💻 Требования
 
-<div align="center"><img src="docs/img/requirements-guide.svg" alt="Системные требования BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-requirements.svg" alt="Системные требования BusVoice" width="100%"></div>
 
 
 - Windows 10 / 11, 64-разрядная
@@ -361,14 +361,14 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## 🐞 Нашли ошибку или есть идея?
 
-<div align="center"><img src="docs/img/community-card.svg" alt="BusVoice — обратная связь с автором" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-feedback.svg" alt="Обратная связь по BusVoice" width="100%"></div>
 
 
 Создайте [обращение в Issues](https://github.com/THEIGOREK/BusVoice/issues/new/choose) — опишите, что случилось, и приложите скриншот.
 
 ## 👤 Автор
 
-<div align="center"><img src="docs/img/community-card.svg" alt="Автор проекта BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/ru-author.svg" alt="Автор проекта BusVoice" width="100%"></div>
 
 
 **THEIGOREK** — делаю инструменты для любителей автобусных симуляторов.
@@ -385,7 +385,7 @@ BusVoice проверяет обновления, скачивает пакет 
 
 <div align="center">
 
-<img src="docs/img/features-overview.svg" alt="BusVoice — stop announcer for openOMSI" width="100%">
+<img src="docs/img/unique/en-cover.svg" alt="BusVoice — stop announcer for openOMSI" width="100%">
 
 # 🚌 BusVoice
 
@@ -415,7 +415,7 @@ Stop announcements · neural voices · music & radio · automatic mode
 
 ## ✨ Why BusVoice?
 
-<div align="center"><img src="docs/img/features-overview.svg" alt="BusVoice features" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-why.svg" alt="Why BusVoice" width="100%"></div>
 
 <table>
 <tr>
@@ -458,7 +458,7 @@ BusVoice checks for new versions, downloads updates and verifies their checksums
 
 ## ✨ What is BusVoice?
 
-<div align="center"><img src="docs/img/features-overview.svg" alt="BusVoice overview" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-features.svg" alt="BusVoice overview" width="100%"></div>
 
 **BusVoice** announces bus stops just like a real passenger information system: signal → “Next stop” → stop name. It runs alongside the game, supports ready-made audio files (MP3 and many other formats), and can speak stop names when no recording is available. For **openOMSI**, automatic mode announces stops without pressing any keys.
 
@@ -468,25 +468,25 @@ BusVoice checks for new versions, downloads updates and verifies their checksums
 
 ## 🌐 Live user counter
 
-<div align="center"><img src="docs/img/online-features.svg" alt="BusVoice online features" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-online.svg" alt="BusVoice online features" width="100%"></div>
 
 The counter in the top-right corner shows how many people are using BusVoice right now. About every 25 seconds, the app sends a random anonymous code (no name, IP address or file paths) and the app version to a public MQTT broker. This data is not stored.
 
 ## 🚌 Multiplayer
 
-<div align="center"><img src="docs/img/online-features.svg" alt="BusVoiceNet multiplayer" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-multiplayer.svg" alt="BusVoiceNet multiplayer" width="100%"></div>
 
 In openOMSI LAN, BusVoice users can hear announcements and music (links/radio) from nearby buses. The BusVoiceNet plugin is installed automatically; in-game settings are opened with `Ctrl+Alt+B`. Audio is positional (3D): announcements and music are clear inside another bus, and quieter outside, only when nearby.
 
 ## 🌦️ Real-world weather
 
-<div align="center"><img src="docs/img/online-features.svg" alt="Real-world weather in BusVoice" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-weather.svg" alt="Real-world weather in BusVoice" width="100%"></div>
 
 In BusVoice settings, enable **Real-world weather**. Choose **Auto** (the airport closest to the map) or select a city manually from the worldwide airport list (ICAO, around 10,000 codes). You can update the list online; if your city is missing, enter its ICAO code. BusVoice writes `metar_sync` and `metar_station` to the openOMSI settings file (`~/.openomsi/launcher.json`); the weather is applied the next time the game starts.
 
 ## 🎯 Features
 
-<div align="center"><img src="docs/img/features-overview.svg" alt="BusVoice features" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-features.svg" alt="BusVoice features" width="100%"></div>
 
 | Feature | Description |
 |---|---|
@@ -518,7 +518,7 @@ Download BusVoice, prepare your route and enjoy automatic announcements in openO
 ### 01 · Download and launch
 
 <div align="center">
-<img src="docs/img/shot_pult.png" alt="BusVoice main window" width="88%">
+<img src="docs/img/unique/en-start-download.svg" alt="Download and launch BusVoice" width="88%">
 </div>
 
 Download the archive using the button above, extract it to a folder and open **BusVoice.exe**.
@@ -526,7 +526,7 @@ Download the archive using the button above, extract it to a folder and open **B
 ### 02 · Prepare your route
 
 <div align="center">
-<img src="docs/img/shot_maps.png" alt="BusVoice maps and routes" width="88%">
+<img src="docs/img/unique/en-start-route.svg" alt="Prepare your route" width="88%">
 </div>
 
 Choose your map and route, add stops or use supported route data.
@@ -534,7 +534,7 @@ Choose your map and route, add stops or use supported route data.
 ### 03 · Configure announcements
 
 <div align="center">
-<img src="docs/img/shot_files.png" alt="BusVoice voice and audio files settings" width="88%">
+<img src="docs/img/unique/en-start-voice.svg" alt="Configure announcements" width="88%">
 </div>
 
 Choose a voice for announcements or add audio files for your stops. Check that everything sounds the way you want.
@@ -542,7 +542,7 @@ Choose a voice for announcements or add audio files for your stops. Check that e
 ### 04 · Control BusVoice during your trip
 
 <div align="center">
-<img src="docs/img/shot_hotkeys.png" alt="BusVoice hotkeys" width="88%">
+<img src="docs/img/unique/en-start-drive.svg" alt="Control BusVoice during your trip" width="88%">
 </div>
 
 Launch openOMSI and use BusVoice controls during your trip. For automatic announcements, enable automatic mode and use the BusVoice plugin.
@@ -559,7 +559,7 @@ Launch openOMSI and use BusVoice controls during your trip. For automatic announ
 
 ## ⌨️ Default hotkeys
 
-<div align="center"><img src="docs/img/hotkeys-guide.svg" alt="BusVoice keyboard shortcuts" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-hotkeys.svg" alt="BusVoice keyboard shortcuts" width="100%"></div>
 
 | Action | Keys |
 |---|---|
@@ -576,12 +576,12 @@ You can change any shortcut in **Settings**. If shortcuts do not work in-game, t
 
 ## ❓ Frequently asked questions
 
-<div align="center"><img src="docs/img/security-guide.svg" alt="BusVoice help and security" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-faq.svg" alt="BusVoice help and support" width="100%"></div>
 
 <details>
 <summary><b>My antivirus flags BusVoice.exe</b></summary>
 
-<div align="center"><img src="docs/img/security-guide.svg" alt="BusVoice security checks" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-security.svg" alt="BusVoice security checks" width="100%"></div>
 
 This may be a **false positive**: `BusVoice.exe` is not signed with a paid certificate, and some browsers or antivirus products flag unsigned applications — especially apps that launch their own Python runtime. Reports are available in the **VirusTotal** section above. You can also scan the file yourself at [VirusTotal](https://www.virustotal.com/).
 
@@ -613,7 +613,7 @@ The openOMSI plugin is installed with the program. Select a scheduled trip in th
 <details>
 <summary><b>How are updates installed?</b></summary>
 
-<div align="center"><img src="docs/img/security-guide.svg" alt="BusVoice update and verification process" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-install.svg" alt="BusVoice update and verification process" width="100%"></div>
 
 At startup, BusVoice checks for updates, downloads them, verifies the checksum and shows what has changed. Use the **“⟳ Update”** button to check manually.
 </details>
@@ -626,7 +626,7 @@ Passenger voices are generated by the game itself. The plugin API does not contr
 
 ## 💻 System requirements
 
-<div align="center"><img src="docs/img/requirements-guide.svg" alt="BusVoice system requirements" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-requirements.svg" alt="BusVoice system requirements" width="100%"></div>
 
 - Windows 10 / 11, 64-bit
 - openOMSI
@@ -634,7 +634,7 @@ Passenger voices are generated by the game itself. The plugin API does not contr
 
 ## 🛡️ Virus scanning
 
-<div align="center"><img src="docs/img/security-guide.svg" alt="BusVoice file security checks" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-security.svg" alt="BusVoice file security checks" width="100%"></div>
 
 Every BusVoice release — both the update file and the portable package — is automatically submitted to **[VirusTotal](https://www.virustotal.com)** (70+ antivirus engines) by GitHub Actions ([workflow script](.github/scripts/vt_scan.py)), without manual steps from the developer. Open a version report to review the scan and compare its SHA-256 hash with your file.
 
@@ -650,13 +650,13 @@ A single detection by a lesser-known antivirus on a packaged application (includ
 
 ## 🐞 Found a bug or have an idea?
 
-<div align="center"><img src="docs/img/community-card.svg" alt="BusVoice community and feedback" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-feedback.svg" alt="BusVoice community and feedback" width="100%"></div>
 
 [Open an issue](https://github.com/THEIGOREK/BusVoice/issues/new/choose), describe what happened and attach a screenshot if possible.
 
 ## 👤 Author
 
-<div align="center"><img src="docs/img/community-card.svg" alt="BusVoice project author" width="100%"></div>
+<div align="center"><img src="docs/img/unique/en-author.svg" alt="BusVoice project author" width="100%"></div>
 
 **THEIGOREK** — building tools for bus simulation fans.
 
