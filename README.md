@@ -30,6 +30,9 @@
 
 ## ✨ Почему BusVoice?
 
+<div align="center"><img src="docs/img/features-overview.svg" alt="Возможности BusVoice" width="100%"></div>
+
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -66,14 +69,6 @@ BusVoice проверяет обновления, скачивает пакет 
 <img src="docs/img/shot_files.png" alt="Настройка озвучки" width="48%">
 <img src="docs/img/shot_hotkeys.png" alt="Горячие клавиши" width="48%">
 </div>
-
-## 🚀 Начать пользоваться
-
-1. **[Скачайте последнюю версию BusVoice](https://github.com/THEIGOREK/BusVoice/releases/latest/download/BusVoice_Portable.zip).**
-2. Распакуйте архив в удобную папку.
-3. Запустите **BusVoice.exe** — Python и необходимые компоненты уже внутри.
-
-Не требуется установщик. Чтобы удалить программу, достаточно удалить её папку.
 
 ---
 
@@ -312,6 +307,8 @@ BusVoice проверяет обновления, скачивает пакет 
 <details>
 <summary><b>Антивирус ругается на BusVoice.exe внутри архива</b></summary>
 
+<div align="center"><img src="docs/img/security-guide.svg" alt="Проверка безопасности BusVoice" width="100%"></div>
+
 Это **ложное срабатывание**: `BusVoice.exe` не подписан платным сертификатом, а такие непромышленные программы часто блокируют браузеры и некоторые антивирусы — особенно те, что запускают другие программы (а BusVoice.exe запускает свой Python). Отчёты проверки лежат в разделе «🛡 Проверка на вирусы» выше, файл можно проверить и самостоятельно на [VirusTotal](https://www.virustotal.com/).
 
 <div align="center">
@@ -326,17 +323,23 @@ BusVoice проверяет обновления, скачивает пакет 
 <details>
 <summary><b>Остановки звучат без MP3 — как это работает?</b></summary>
 
+<div align="center"><img src="docs/img/features-overview.svg" alt="Голосовые объявления BusVoice" width="100%"></div>
+
 Если для остановки нет файла, её озвучивает нейроголос Microsoft, выбранный в «Настройках → Голос озвучки». При первой озвучке фразы нужен интернет, потом она хранится на диске. Файл остановки (имя файла = название остановки) всегда в приоритете.
 </details>
 
 <details>
 <summary><b>Как работает авто-режим?</b></summary>
 
+<div align="center"><img src="docs/img/shot_pult.png" alt="BusVoice в работе" width="85%"></div>
+
 Плагин для openOMSI устанавливается вместе с программой. Выберите рейс с расписанием в игре — BusVoice сам определит прибытие и отъезд. Горячие клавиши работают и без плагина.
 </details>
 
 <details>
 <summary><b>Как обновляется программа?</b></summary>
+
+<div align="center"><img src="docs/img/security-guide.svg" alt="Проверка и обновление BusVoice" width="100%"></div>
 
 При запуске BusVoice сам проверяет обновления, скачивает их, сверяет контрольную сумму и показывает, что изменилось. Кнопка **«⟳ Обновить»** проверяет версию вручную.
 </details>
