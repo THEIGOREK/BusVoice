@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/img/banner.png" alt="BusVoice — автоинформатор остановок для openOMSI" width="100%">
+<img src="docs/img/features-overview.svg" alt="BusVoice — автоинформатор остановок для openOMSI" width="100%">
 
 # 🚌 BusVoice
 
@@ -49,8 +49,8 @@
 ### 🎵 Музыка и радио
 Слушайте собственные треки, радио и поддерживаемые онлайн-источники. Во время объявления музыка приглушается.
 
-### 🎨 Интерфейс под себя
-Удобная мини-панель поверх игры, горячие клавиши и пять языков интерфейса.
+### 🪟 Удобное управление
+Мини-панель поверх игры, горячие клавиши и пять языков интерфейса.
 
 ### 🔄 Обновления без лишних действий
 BusVoice проверяет обновления, скачивает пакет и сверяет контрольную сумму.
@@ -79,6 +79,9 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## ✨ Что это
 
+<div align="center"><img src="docs/img/features-overview.svg" alt="Возможности BusVoice" width="100%"></div>
+
+
 **BusVoice** объявляет остановки в автобусе так, как это делает настоящий информатор: сигнал → «Следующая остановка» → название. Программа работает поверх игры, понимает готовые озвучки (MP3 и десятки других форматов) и умеет сама озвучивать названия голосом, если файла нет. Для **openOMSI** есть авто-режим: остановки объявляются сами, без нажатия клавиш.
 
 <div align="center">
@@ -87,17 +90,29 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## Счётчик «онлайн»
 
+<div align="center"><img src="docs/img/online-features.svg" alt="Онлайн-возможности BusVoice" width="100%"></div>
+
+
 Справа вверху показывается, сколько человек пользуется BusVoice прямо сейчас. Для этого программа раз в ~25 секунд отправляет в публичный MQTT-брокер случайный анонимный код (без имени, IP-адреса и путей) и номер версии. Данные нигде не сохраняются.
 
 ## Игра по сети
+
+<div align="center"><img src="docs/img/online-features.svg" alt="Игра по сети BusVoiceNet" width="100%"></div>
+
 
 В openOMSI LAN игроки с BusVoice слышат друг друга: объявления остановок и музыку (ссылка/радио) соседнего автобуса. Плагин BusVoiceNet ставится автоматически, настройки в игре — `Ctrl+Alt+B`. Звук объёмный (3D): внутри чужого автобуса музыку и объявления слышно нормально, снаружи — тихо и только рядом с автобусом.
 
 ## Реальная погода
 
+<div align="center"><img src="docs/img/online-features.svg" alt="Реальная погода в BusVoice" width="100%"></div>
+
+
 В настройках BusVoice: галочка «Реальная погода», режим «Авто» (ближайший к карте аэропорт) или выбор города вручную из списка аэропортов мира (ICAO, ~10 000 кодов). Список можно обновить из интернета; если вашего города нет — впишите код ICAO. BusVoice записывает `metar_sync` и `metar_station` в настройки openOMSI (`~/.openomsi/launcher.json`), погода применяется при следующем запуске игры.
 
 ## 🎯 Возможности
+
+<div align="center"><img src="docs/img/features-overview.svg" alt="Основные возможности BusVoice" width="100%"></div>
+
 
 | | |
 |---|---|
@@ -108,12 +123,15 @@ BusVoice проверяет обновления, скачивает пакет 
 | 🎵 **Музыка и радио** | Свои файлы, радио, ссылки (YouTube и другие сайты), VK, Яндекс Музыка. Во время объявления музыка становится тише. |
 | 🪟 **Мини-панель поверх игры** | Бегущая строка, два ползунка громкости (информатор и музыка), прозрачность и масштаб. |
 | ⌨️ **Горячие клавиши** | Работают поверх openOMSI, настраиваются в программе. |
-| 🪟 **Мини-панель** | Компактное управление поверх игры: объявления, музыка и громкость под рукой. |
+
 | 🌍 **5 языков интерфейса** | Русский, English, Українська, Беларуская, Қазақша — с флагами. |
 | 🔄 **Автообновление** | Программа сама проверяет новую версию и показывает окно «Что нового». Заходить на GitHub не нужно. |
 | 🎧 **Много форматов звука** | WAV, AIFF, FLAC, ALAC, APE, WavPack, TAK, MP3, AAC, OGG, Opus, WMA, DSD, DTS, AC3 и другие. |
 
 ## 📥 Установка
+
+<div align="center"><img src="docs/img/install_steps.png" alt="Этапы установки BusVoice" width="100%"></div>
+
 
 Никакого установщика — скачиваете архив, распаковываете и сразу играете. Внутри уже всё нужное, включая свой Python.
 
@@ -128,6 +146,9 @@ BusVoice проверяет обновления, скачивает пакет 
 **Как удалить:** удалите всё содержимое папки, после этого удалите саму папку. Больше ничего в системе не остаётся.
 
 ## 🛡 Проверка на вирусы
+
+<div align="center"><img src="docs/img/security-guide.svg" alt="Как проверяется архив BusVoice" width="100%"></div>
+
 
 Каждая версия BusVoice — и файл обновления, и установщик — автоматически отправляется на **[VirusTotal](https://www.virustotal.com)** (70+ антивирусных движков) прямо из GitHub Actions ([код](.github/scripts/vt_scan.py)), без участия автора. Нажмите на версию, чтобы открыть отчёт VirusTotal и сверить хеш SHA-256 со своим файлом.
 
@@ -267,6 +288,9 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## ⌨️ Горячие клавиши по умолчанию
 
+<div align="center"><img src="docs/img/hotkeys-guide.svg" alt="Подсказка по горячим клавишам BusVoice" width="100%"></div>
+
+
 | Действие | Клавиши |
 |---|---|
 | Следующая остановка | `Alt` + `5` |
@@ -281,6 +305,9 @@ BusVoice проверяет обновления, скачивает пакет 
 Любую клавишу можно поменять в «Настройках». Если клавиши не срабатывают в игре — запустите ярлык от имени администратора.
 
 ## ❓ Частые вопросы
+
+<div align="center"><img src="docs/img/security-guide.svg" alt="Помощь и безопасность BusVoice" width="100%"></div>
+
 
 <details>
 <summary><b>Антивирус ругается на BusVoice.exe внутри архива</b></summary>
@@ -322,15 +349,24 @@ BusVoice проверяет обновления, скачивает пакет 
 
 ## 💻 Требования
 
+<div align="center"><img src="docs/img/requirements-guide.svg" alt="Системные требования BusVoice" width="100%"></div>
+
+
 - Windows 10 / 11, 64-разрядная
 - openOMSI
 - Интернет при установке (скачиваются библиотеки), для голосов, радио и обновлений
 
 ## 🐞 Нашли ошибку или есть идея?
 
+<div align="center"><img src="docs/img/community-card.svg" alt="BusVoice — обратная связь с автором" width="100%"></div>
+
+
 Создайте [обращение в Issues](https://github.com/THEIGOREK/BusVoice/issues/new/choose) — опишите, что случилось, и приложите скриншот.
 
 ## 👤 Автор
+
+<div align="center"><img src="docs/img/community-card.svg" alt="Автор проекта BusVoice" width="100%"></div>
+
 
 **THEIGOREK** — делаю инструменты для любителей автобусных симуляторов.
 
@@ -344,7 +380,7 @@ BusVoice проверяет обновления, скачивает пакет 
 <details>
 <summary><b>🇬🇧 English</b></summary>
 
-**BusVoice** is a modern stop announcer for **openOMSI**: signal → "Next stop" → stop name, with neural voices (BEL · UK · KAZ · ENG · RUS) when no audio file exists, music & radio, an in-game mini panel, hotkeys, themes, 5 interface languages and an **automatic mode for openOMSI** (no key presses needed).
+**BusVoice** is a modern stop announcer for **openOMSI**: signal → "Next stop" → stop name, with neural voices (BEL · UK · KAZ · ENG · RUS) when no audio file exists, music & radio, an in-game mini panel, hotkeys, 5 interface languages and an **automatic mode for openOMSI** (no key presses needed).
 
 **Install:** download [BusVoice_Portable.zip](https://github.com/THEIGOREK/BusVoice/releases/latest/download/BusVoice_Portable.zip), extract it into any folder, and open **BusVoice.exe** inside that folder. No installer, nothing else to download — its own Python is already bundled. To remove it, delete the folder.
 
