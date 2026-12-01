@@ -4,20 +4,77 @@
 
 # 🚌 BusVoice
 
-**Современный автоинформатор остановок для openOMSI**
-голос · музыка · радио · авто-режим · 5 языков
+### Автоинформатор, который оживляет поездки в openOMSI
 
-[![Скачать](https://img.shields.io/badge/⬇_Скачать_BusVoice_Portable.zip-17A398?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/THEIGOREK/BusVoice/releases/latest/download/BusVoice_Portable.zip)
+Объявления остановок · нейроголоса · музыка и радио · автоматический режим
 
-[![Версия](https://img.shields.io/github/v/release/THEIGOREK/BusVoice?style=flat-square&color=17A398&label=версия)](https://github.com/THEIGOREK/BusVoice/releases/latest)
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Python](https://img.shields.io/badge/Python-уже%20внутри-3776AB?style=flat-square&logo=python&logoColor=white)
-![Языки](https://img.shields.io/badge/языки-RU%20·%20BE%20·%20UK%20·%20EN%20·%20KZ-FFD666?style=flat-square)
-![Обновления](https://img.shields.io/badge/обновления-автоматические-17A398?style=flat-square)
+[![Скачать BusVoice](https://img.shields.io/badge/⬇_Скачать_BusVoice-17A398?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/THEIGOREK/BusVoice/releases/latest/download/BusVoice_Portable.zip)
+[![Последняя версия](https://img.shields.io/github/v/release/THEIGOREK/BusVoice?style=for-the-badge&color=263746)](https://github.com/THEIGOREK/BusVoice/releases/latest)
 
-[YouTube](https://www.youtube.com/@THEIGOREK) · [ВКонтакте](https://vk.ru/the_igorek) · [Telegram](https://t.me/the_ig0rek) · [❤ Поддержать автора](https://dalink.to/theigorek)
+![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=flat-square&logo=windows&logoColor=white)
+![5 языков](https://img.shields.io/badge/Интерфейс-5%20языков-7C5CFC?style=flat-square)
+![Автообновления](https://img.shields.io/badge/Обновления-автоматические-17A398?style=flat-square)
+
+[YouTube](https://www.youtube.com/@THEIGOREK) · [ВКонтакте](https://vk.ru/the_igorek) · [Telegram](https://t.me/the_ig0rek) · [Поддержать автора](https://dalink.to/theigorek)
 
 </div>
+
+---
+
+> **BusVoice превращает обычную поездку в полноценную работу автобусного информатора.**
+> Программа объявляет остановки, озвучивает названия голосом, управляет музыкой и умеет работать автоматически в openOMSI.
+
+<div align="center">
+<img src="docs/img/shot_pult.png" alt="Интерфейс пульта BusVoice" width="92%">
+</div>
+
+## ✨ Почему BusVoice?
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚏 Реалистичные объявления
+Сигнал, фраза «Следующая остановка», название и объявление конечной — настройте последовательность под себя.
+
+### 🗣️ Озвучка без готовых файлов
+Если нет записи остановки, её произнесёт голос Microsoft. Поддерживаются пять языков озвучки.
+
+### 🤖 Автоматический режим
+Для openOMSI программа отслеживает рейс и объявляет остановки без нажатия клавиш.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎵 Музыка и радио
+Слушайте собственные треки, радио и поддерживаемые онлайн-источники. Во время объявления музыка приглушается.
+
+### 🎨 Интерфейс под себя
+Темы оформления, мини-панель поверх игры, горячие клавиши и пять языков интерфейса.
+
+### 🔄 Обновления без лишних действий
+BusVoice проверяет обновления, скачивает пакет и сверяет контрольную сумму.
+
+</td>
+</tr>
+</table>
+
+## 👀 Посмотрите, как это выглядит
+
+<div align="center">
+<img src="docs/img/shot_maps.png" alt="Карты и маршруты" width="48%">
+<img src="docs/img/shot_files.png" alt="Настройка озвучки" width="48%">
+<img src="docs/img/shot_hotkeys.png" alt="Горячие клавиши" width="48%">
+<img src="docs/img/shot_themes.png" alt="Темы оформления" width="48%">
+</div>
+
+## 🚀 Начать пользоваться
+
+1. **[Скачайте последнюю версию BusVoice](https://github.com/THEIGOREK/BusVoice/releases/latest/download/BusVoice_Portable.zip).**
+2. Распакуйте архив в удобную папку.
+3. Запустите **BusVoice.exe** — Python и необходимые компоненты уже внутри.
+
+Не требуется установщик. Чтобы удалить программу, достаточно удалить её папку.
 
 ---
 
