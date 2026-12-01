@@ -638,5 +638,15 @@
   "total": 65,
   "date": "2026-11-29 09:03 UTC",
   "done": true
+ },
+ {
+  "version": "1.59.0",
+  "file": "update.zip",
+  "sha256": "3391eec4b08c5fb6066cd3c97784ca33b20809b21c8a3dd29606d1efd48a42e0",
+  "malicious": 0,
+  "suspicious": 0,
+  "total": 65,
+  "date": "2026-12-01 05:30 UTC",
+  "done": true
  }
 ]
