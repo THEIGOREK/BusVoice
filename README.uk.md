@@ -12,7 +12,7 @@
 
 <sub>📌 Поточна версія: **v0.4.0** · 💻 Windows 10 / 11</sub>
 
-[⬇️ Завантажити останню версію](https://github.com/THEIGOREK/BusVoiceProject/releases/latest) · [🐛 Повідомити про помилку](https://github.com/THEIGOREK/BusVoiceProject/issues)
+[⬇️ Завантажити останню версію](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Повідомити про помилку](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
 ---
 
@@ -35,7 +35,7 @@
 <p align="center"><img src="themes.jpg" alt="Теми оформлення" width="96%"></p>
 
 ## Завантаження та запуск
-1. Відкрийте сторінку [останнього релізу](https://github.com/THEIGOREK/BusVoiceProject/releases/latest).
+1. Відкрийте сторінку [останнього релізу](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
 2. Завантажте **BusVoiceProject.exe** з розділу Assets.
 3. Створіть папку, наприклад `C:\BusVoice`, і помістіть туди EXE.
 4. Запустіть `BusVoiceProject.exe`.
@@ -79,7 +79,7 @@
 
 **📁 Де зберігаються маршрути й налаштування?** У папці `%APPDATA%\BusVoiceProject`. Під час оновлення дані користувача зберігаються.
 
-**🐛 Як повідомити про помилку чи запропонувати покращення?** Створіть [звернення в Issues](https://github.com/THEIGOREK/BusVoiceProject/issues). Будемо раді вашим відгукам!
+**🐛 Як повідомити про помилку чи запропонувати покращення?** Створіть [звернення в Issues](https://github.com/THEIGOREK/BusVoice-Project/issues). Будемо раді вашим відгукам!
 
 ## Перевірка безпеки
 <p align="center"><a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-перевірка%20файлів-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal"></a></p>
