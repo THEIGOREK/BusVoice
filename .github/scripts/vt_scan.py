@@ -4,7 +4,7 @@ import hashlib, json, os, sys, time, uuid, datetime, urllib.request, urllib.erro
 
 KEY = os.environ.get("VT_API_KEY", "").strip()
 API = "https://www.virustotal.com/api/v3"
-FILES = ["update.zip"]
+FILES = ["BusVoiceProject.exe", "update.zip"]
 HIST = "docs/virustotal/history.json"
 PAGE = "docs/VIRUSTOTAL.md"
 README = "README.md"
@@ -49,7 +49,7 @@ def wait(aid):
 def main():
     if not KEY:
         sys.exit("Не задан секрет VT_API_KEY (Settings → Secrets and variables → Actions)")
-    ver = json.load(open("update.json", encoding="utf-8"))["version"]
+    ver = open("PROJECT_VERSION", encoding="utf-8").read().strip()
     hist = json.load(open(HIST, encoding="utf-8")) if os.path.exists(HIST) else []
     now = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
     for fn in FILES:
