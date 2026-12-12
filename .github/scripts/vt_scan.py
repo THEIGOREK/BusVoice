@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Отправляет файлы обновления в VirusTotal и обновляет страницу docs/VIRUSTOTAL.md."""
+"""Отправляет новую сборку BusVoiceProject.exe в VirusTotal и обновляет страницу docs/VIRUSTOTAL.md."""
 import hashlib, json, os, sys, time, uuid, datetime, urllib.request, urllib.error
 
 KEY = os.environ.get("VT_API_KEY", "").strip()
