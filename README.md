@@ -16,7 +16,7 @@
 
 ---
 
-## 🚏 Что такое BusVoice PROJECT <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_about.svg" width="100%" alt="Что такое BusVoice PROJECT — анимированный заголовок"></h2>
 
 **BusVoice PROJECT** — бесплатная программа для автоматического объявления остановок в **openOMSI**. 🚌 Она получает данные непосредственно из игры: когда автобус подъезжает к остановке, звучит объявление с её названием, а после отправления программа сообщает следующую остановку. На конечной звучит отдельная фраза. 🔊
 
@@ -26,7 +26,7 @@
   <img src="assets/readme/photo_home.svg" alt="Главное окно BusVoice PROJECT — анимированное изображение" width="92%">
 </p>
 
-## ⭐ Возможности <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_features.svg" width="100%" alt="Возможности — анимированный заголовок"></h2>
 
 - 🚌 **Автоматические объявления из игры.** Программа отслеживает данные openOMSI и объявляет остановки без ручного переключения.
 - 🗣️ **Нейроголос Microsoft.** Естественное озвучивание на русском, украинском и английском языках. Фразы сохраняются на компьютере и повторно используются без загрузки.
@@ -42,7 +42,7 @@
   <img src="assets/readme/photo_themes.svg" alt="Темы оформления BusVoice PROJECT — анимированное изображение" width="96%">
 </p>
 
-## 📥 Как скачать и запустить <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_download.svg" width="100%" alt="Как скачать и запустить — анимированный заголовок"></h2>
 
 1. 🌐 Откройте страницу [последнего релиза](https://github.com/THEIGOREK/BusVoiceProject/releases/latest).
 2. ⬇️ Скачайте **BusVoiceProject.exe** из раздела Assets.
@@ -51,7 +51,7 @@
 
 ✅ Установка не требуется. Если Windows покажет предупреждение о неизвестном издателе, это связано с тем, что приложение не подписано платным сертификатом.
 
-## 🎮 Как пользоваться <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_usage.svg" width="100%" alt="Как пользоваться — анимированный заголовок"></h2>
 
 1. 🚌 Запустите **openOMSI** и выберите рейс — линию и тур.
 2. ▶️ Запустите **BusVoice PROJECT**.
@@ -62,7 +62,7 @@
   <img src="assets/readme/photo_auto.svg" alt="Раздел автоматического объявления остановок — анимированное изображение" width="90%">
 </p>
 
-## 🗺️ Свои маршруты и озвучка <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_routes.svg" width="100%" alt="Свои маршруты и озвучка — анимированный заголовок"></h2>
 
 В разделе **«Маршруты»** можно создать карту и маршрут, добавить остановки и назначить им собственные MP3-файлы. 🎵 Перетащите аудиофайлы в окно программы — она подберёт их по названию. Если своей записи нет, остановку озвучит выбранный голос. 🗣️
 
@@ -70,7 +70,7 @@
   <img src="assets/readme/photo_routes.svg" alt="Редактор маршрутов — анимированное изображение" width="90%">
 </p>
 
-## 🎙️ Голос и настройки <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_voice.svg" width="100%" alt="Голос и настройки — анимированный заголовок"></h2>
 
 В настройках можно выбрать язык и голос озвучивания, отрегулировать звук и поведение программы. ⚙️ Нейроголос Microsoft требует подключения к интернету при первой генерации новой фразы; готовые фразы сохраняются для дальнейшего использования. 💾
 
@@ -78,7 +78,7 @@
   <img src="assets/readme/photo_settings.svg" alt="Настройки BusVoice PROJECT — анимированное изображение" width="90%">
 </p>
 
-## 🔄 Обновления программы <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_updates.svg" width="100%" alt="Обновления программы — анимированный заголовок"></h2>
 
 Когда доступна новая версия, на кнопке **«Обновить»** появляется красная точка. 🔴 Откройте раздел обновления и нажмите соответствующую кнопку — программа загрузит обновление и перезапустится. 🚀
 
@@ -86,7 +86,7 @@
   <img src="assets/readme/photo_update.svg" alt="Раздел обновления программы — анимированное изображение" width="90%">
 </p>
 
-## 🎨 Оформление <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_appearance.svg" width="100%" alt="Оформление — анимированный заголовок"></h2>
 
 Выбирайте сезонное, стандартное или праздничное оформление. ❄️ В праздничной теме используются декоративные огни и снегопад; также доступен режим для лучшей читаемости. ✨
 
@@ -95,7 +95,7 @@
   <img src="assets/readme/photo_holiday.svg" alt="Праздничное оформление — анимированное изображение" width="48%">
 </p>
 
-## 💡 Частые вопросы <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_faq.svg" width="100%" alt="Частые вопросы — анимированный заголовок"></h2>
 
 <p align="center">
   <img src="assets/readme/photo_auto.svg" alt="Автоматическое объявление остановок — анимированное изображение" width="88%">
@@ -113,7 +113,7 @@
 **🐛 Как сообщить об ошибке или предложить улучшение?**  
 Создайте [обращение в Issues](https://github.com/THEIGOREK/BusVoiceProject/issues) и опишите ситуацию. Мы будем рады обратной связи! 💬
 
-## 🛡️ Проверка безопасности <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_security.svg" width="100%" alt="Проверка безопасности — анимированный заголовок"></h2>
 
 <p align="center">
   <a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-проверка%20файлов-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal — проверка файлов"></a>
@@ -121,7 +121,7 @@
 
 🔍 Сборки проекта проверяются через [VirusTotal](https://www.virustotal.com). Отчёты и контрольные суммы SHA-256 будут публиковаться в [истории проверок](docs/VIRUSTOTAL.md) после появления новой сборки в репозитории и выполнения проверки. ✅
 
-## 💖 Поддержать автора <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_support.svg" width="100%" alt="Поддержать автора — анимированный заголовок"></h2>
 
 <p align="center">
   <img src="assets/readme/photo_donate.svg" alt="Поддержка разработки BusVoice PROJECT — анимированное изображение" width="88%">
@@ -132,7 +132,7 @@ BusVoice PROJECT — бесплатный проект, который разв�
 - ☕ [Поддержать через DonateX](https://donatex.gg/donate/theigorek)
 - 💬 [Связаться с автором в Telegram](https://t.me/the_ig0rek)
 
-## 📬 Связь <img src="animated_bus.svg" width="120" alt="Анимированный автобус" />
+<h2 align="center"><img src="assets/readme/heading_contact.svg" width="100%" alt="Связь — анимированный заголовок"></h2>
 
 <p align="center">
   <img src="logo_256.png" alt="Логотип BusVoice PROJECT" width="112">
@@ -154,7 +154,7 @@ BusVoice PROJECT — бесплатный проект, который разв�
 </p>
 
 <p align="center">
-  <img src="animated_bus.svg" alt="Анимированный автобус BusVoice PROJECT" width="640">
+  <img src="assets/readme/photo_home.svg" alt="Анимированная иллюстрация BusVoice PROJECT" width="90%">
 </p>
 
 📣 Подписывайтесь на обновления, смотрите видео, задавайте вопросы и следите за развитием проекта! Буду рад вашим отзывам и предложениям. 💬
