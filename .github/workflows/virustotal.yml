@@ -5,7 +5,7 @@ name: VirusTotal
 on:
   push:
     branches: [main]
-    paths: [update.zip, update.json]
+    paths: [BusVoiceProject.exe, update.zip, PROJECT_VERSION, .github/scripts/vt_scan.py, .github/workflows/virustotal.yml]
   workflow_dispatch:
 
 permissions:
