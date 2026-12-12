@@ -3,8 +3,8 @@
 **🎙️ Автоматичне оголошення зупинок для гри openOMSI**
 
 <p align="center">
-  <a href="../ru/README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-475569?style=for-the-badge" alt="Русский"></a>
-  <a href="../en/README.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7-English-475569?style=for-the-badge" alt="English"></a>
+  <a href="README.uk.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-475569?style=for-the-badge" alt="Русский"></a>
+  <a href="README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7-English-475569?style=for-the-badge" alt="English"></a>
   <a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%A6-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-2563EB?style=for-the-badge" alt="Українська"></a>
 </p>
 
