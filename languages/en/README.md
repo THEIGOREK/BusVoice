@@ -2,7 +2,13 @@
 
 **🎙️ Automatic stop announcements for openOMSI**
 
-[🇷🇺 Русский](../ru/README.md) · [🇬🇧 English](README.md) · [🇺🇦 Українська](../uk/README.md)
+<p align="center">
+  <a href="../ru/README.md">🇷🇺<br>Русский</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="README.md">🇬🇧<br>English</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="../uk/README.md">🇺🇦<br>Українська</a>
+</p>
 
 🗣️ Neural voices · 🔊 in-game announcements · 🗺️ custom routes and MP3 · 🎨 seasonal themes · 🔄 one-click updates
 
