@@ -4,7 +4,7 @@ import hashlib, json, os, sys, time, uuid, datetime, urllib.request, urllib.erro
 
 KEY = os.environ.get("VT_API_KEY", "").strip()
 API = "https://www.virustotal.com/api/v3"
-FILES = ["BusVoiceProject.exe", "update.zip"]
+FILES = ["BusVoiceProject.exe"]
 HIST = "docs/virustotal/history.json"
 PAGE = "docs/VIRUSTOTAL.md"
 README = "README.md"
@@ -77,7 +77,7 @@ def vkey(v):
 def render(hist):
     rows = sorted(hist, key=lambda e: (vkey(e["version"]), e["file"]), reverse=True)
     out = ["# 🛡 Проверка на вирусы (VirusTotal)", "",
-           "Каждая версия BusVoice — и файл обновления, и установщик — автоматически отправляется на [VirusTotal](https://www.virustotal.com) "
+           "Каждая новая сборка BusVoiceProject.exe автоматически отправляется на [VirusTotal](https://www.virustotal.com) "
            "(70+ антивирусных движков) прямо из GitHub Actions, без участия автора. Нажмите на версию, чтобы открыть отчёт VirusTotal "
            "и сверить хеш SHA-256 со своим файлом.", "",
            "| Версия | Файл | Результат | Проверено | SHA-256 |", "|---|---|---|---|---|"]
