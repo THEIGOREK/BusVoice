@@ -1,6 +1,6 @@
 <div align="center">
 
-![BusVoice PROJECT](docs/images/banner_readme_1280x320.png)
+![BusVoice PROJECT](docs/images/banner_readme_1280x320.jpg)
 
 # BusVoice PROJECT
 
