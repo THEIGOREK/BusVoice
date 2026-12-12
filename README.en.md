@@ -91,7 +91,7 @@ Builds are scanned with [VirusTotal](https://www.virustotal.com). Reports and SH
 
 BusVoice PROJECT is a free, independently developed project. 🛠️ If you find it useful, you can support its continued development. Every contribution helps! ❤️
 
-- ☕ [Support via DonateX](https://donatex.gg/donate/theigorek)
+- 💲 [Support via DonateX](https://donatex.gg/donate/theigorek)
 - 💳 [Support via Russian bank card](https://finance.ozon.ru/apps/sbp/ozonbankpay/019d7034-8849-7d34-b347-e2f3e74814d8)
 
 ## Contact
