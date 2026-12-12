@@ -100,7 +100,6 @@ BusVoice PROJECT — безкоштовний проєкт, який розви�
 <a href="https://t.me/the_ig0rek"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 <a href="https://www.youtube.com/@THEIGOREK"><img src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://vk.ru/the_igorek"><img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK"></a>
-<a href="https://github.com/THEIGOREK"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 <p align="center"><img src="screen_home.jpg" alt="BusVoice PROJECT" width="90%"></p>
 
