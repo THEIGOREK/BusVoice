@@ -1,6 +1,6 @@
 <div align="center">
 
-![BusVoice PROJECT](docs/images/banner_readme_1280x320.jpg)
+![BusVoice PROJECT](banner_readme_1280x320.jpg)
 
 # BusVoice PROJECT
 
@@ -23,7 +23,7 @@
 Программа создана для тех, кто хочет сделать поездки в openOMSI более реалистичными — с голосовым сопровождением, собственными маршрутами и привычным оформлением.
 
 <p align="center">
-  <img src="docs/images/screen_home.jpg" alt="Главное окно BusVoice PROJECT" width="92%">
+  <img src="screen_home.jpg" alt="Главное окно BusVoice PROJECT" width="92%">
 </p>
 
 ## Возможности
@@ -39,7 +39,7 @@
 - 🌍 **Три языка интерфейса.** Русский, украинский и английский.
 
 <p align="center">
-  <img src="docs/images/themes.jpg" alt="Темы оформления BusVoice PROJECT" width="96%">
+  <img src="themes.jpg" alt="Темы оформления BusVoice PROJECT" width="96%">
 </p>
 
 ## Как скачать и запустить
@@ -59,7 +59,7 @@
 4. Начните поездку: программа сама будет объявлять текущую и следующую остановки.
 
 <p align="center">
-  <img src="docs/images/screen_auto.jpg" alt="Раздел автоматического объявления остановок" width="90%">
+  <img src="screen_auto.jpg" alt="Раздел автоматического объявления остановок" width="90%">
 </p>
 
 ## Свои маршруты и озвучка
@@ -67,7 +67,7 @@
 В разделе **«Маршруты»** можно создать карту и маршрут, добавить остановки и назначить им собственные MP3-файлы. Перетащите аудиофайлы в окно программы — она подберёт их по названию. Если своей записи нет, остановку озвучит выбранный голос.
 
 <p align="center">
-  <img src="docs/images/screen_routes.jpg" alt="Редактор маршрутов" width="90%">
+  <img src="screen_routes.jpg" alt="Редактор маршрутов" width="90%">
 </p>
 
 ## Голос и настройки
@@ -75,7 +75,7 @@
 В настройках можно выбрать язык и голос озвучивания, отрегулировать звук и поведение программы. Нейроголос Microsoft требует подключения к интернету при первой генерации новой фразы; готовые фразы сохраняются для дальнейшего использования.
 
 <p align="center">
-  <img src="docs/images/screen_settings.jpg" alt="Настройки BusVoice PROJECT" width="90%">
+  <img src="screen_settings.jpg" alt="Настройки BusVoice PROJECT" width="90%">
 </p>
 
 ## Обновления программы
@@ -83,7 +83,7 @@
 Когда доступна новая версия, на кнопке **«Обновить»** появляется красная точка. Откройте раздел обновления и нажмите соответствующую кнопку — программа загрузит обновление и перезапустится.
 
 <p align="center">
-  <img src="docs/images/screen_update.jpg" alt="Раздел обновления программы" width="90%">
+  <img src="screen_update.jpg" alt="Раздел обновления программы" width="90%">
 </p>
 
 ## Оформление
@@ -91,8 +91,8 @@
 Выбирайте сезонное, стандартное или праздничное оформление. В праздничной теме используются декоративные огни и снегопад; также доступен режим для лучшей читаемости.
 
 <p align="center">
-  <img src="docs/images/screen_appearance.jpg" alt="Выбор оформления" width="48%">
-  <img src="docs/images/screen_holiday.jpg" alt="Праздничное оформление" width="48%">
+  <img src="screen_appearance.jpg" alt="Выбор оформления" width="48%">
+  <img src="screen_holiday.jpg" alt="Праздничное оформление" width="48%">
 </p>
 
 ## Частые вопросы
