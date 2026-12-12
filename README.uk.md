@@ -3,11 +3,7 @@
 **🎙️ Автоматичне оголошення зупинок для гри openOMSI**
 
 <p align="center">
-  <a href="languages/ru/README.md">🇷🇺<br>Русский</a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="languages/en/README.md">🇬🇧<br>English</a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="languages/uk/README.md">🇺🇦<br>Українська</a>
+  🇷🇺 [Русский](languages/ru/README.md)　·　🇬🇧 [English](languages/en/README.md)　·　🇺🇦 **Українська**
 </p>
 
 🗣️ Нейроголоси · 🔊 озвучення безпосередньо в грі · 🗺️ власні маршрути та MP3 · 🎨 сезонне оформлення · 🔄 оновлення в один клік
