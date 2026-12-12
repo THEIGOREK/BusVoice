@@ -1,0 +1,106 @@
+# 🚌 BusVoice PROJECT
+
+**🎙️ Automatic stop announcements for openOMSI**
+
+[🇷🇺 Русский](languages/ru/README.md) · [🇬🇧 English](languages/en/README.md) · [🇺🇦 Українська](languages/uk/README.md)
+
+🗣️ Neural voices · 🔊 in-game announcements · 🗺️ custom routes and MP3 · 🎨 seasonal themes · 🔄 one-click updates
+
+<sub>📌 Current version: **v0.4.0** · 💻 Windows 10 / 11</sub>
+
+[⬇️ Download the latest version](https://github.com/THEIGOREK/BusVoiceProject/releases/latest) · [🐛 Report a bug](https://github.com/THEIGOREK/BusVoiceProject/issues)
+
+---
+
+## About BusVoice PROJECT
+**BusVoice PROJECT** is a free application for automatic stop announcements in **openOMSI**. 🚌 It receives data directly from the game: when the bus approaches a stop, the app announces its name; after departure, it announces the next stop. A separate phrase is played at the terminus. 🔊
+
+<p align="center"><img src="../../screen_home.jpg" alt="BusVoice PROJECT main window" width="92%"></p>
+
+## Features
+- 🚌 **Automatic in-game announcements** based on openOMSI telemetry.
+- 🗣️ **Microsoft neural voices** in Russian, Ukrainian and English. Generated phrases are cached locally and reused.
+- 🔔 **Announcement sounds and phrases:** “Stop”, “Next stop” and “Final stop”.
+- 🎚️ **Sequential playback:** announcements do not overlap.
+- 📁 **Custom routes and MP3 files:** create routes, add stops and use your own audio.
+- ⌨️ **Hotkeys** work even while the game window is focused.
+- 🎨 **Themes:** seasonal, standard night, festive and readability modes.
+- 🔄 **One-click updates** with update notifications and guided installation.
+- 🌍 **Three interface languages:** Russian, Ukrainian and English.
+
+<p align="center"><img src="../../themes.jpg" alt="Themes" width="96%"></p>
+
+## Download and launch
+1. Open the [latest release](https://github.com/THEIGOREK/BusVoiceProject/releases/latest).
+2. Download **BusVoiceProject.exe** from Assets.
+3. Create a folder such as `C:\BusVoice` and place the EXE there.
+4. Run `BusVoiceProject.exe`.
+
+✅ No installation is required. Windows may show an unknown publisher warning because the app is not signed with a paid certificate.
+
+## How to use
+1. Launch **openOMSI** and select a trip — a line and a tour.
+2. Launch **BusVoice PROJECT**.
+3. Open **Auto announcements** and enable automatic stop announcements using live telemetry.
+4. Start your trip: the app announces the current and next stops automatically.
+
+<p align="center"><img src="../../screen_auto.jpg" alt="Automatic announcements" width="90%"></p>
+
+## Custom routes and audio
+In **Routes**, create a map and route, add stops and assign your own MP3 files. 🎵 Drag audio files into the app window — they are matched by filename. If you have no recording, the selected voice announces the stop.
+
+<p align="center"><img src="../../screen_routes.jpg" alt="Route editor" width="90%"></p>
+
+## Voice and settings
+Choose the announcement language and voice, adjust audio and app behavior. ⚙️ Microsoft neural voices need an internet connection to generate a new phrase for the first time; generated phrases are cached for later use.
+
+<p align="center"><img src="../../screen_settings.jpg" alt="Settings" width="90%"></p>
+
+## Program updates
+When a new version is available, a red dot appears on the **Update** button. 🔴 Open the update section and press the button — the app downloads the update and restarts.
+
+<p align="center"><img src="../../screen_update.jpg" alt="Updates" width="90%"></p>
+
+## Appearance
+Choose a seasonal, standard or festive theme. ❄️ The festive theme includes decorative lights and snowfall; a readability mode is also available.
+
+<p align="center"><img src="../../screen_appearance.jpg" alt="Appearance" width="48%"> <img src="../../screen_holiday.jpg" alt="Festive theme" width="48%"></p>
+
+## Frequently asked questions
+<p align="center"><img src="../../screen_auto.jpg" alt="Automatic announcements" width="88%"></p>
+
+**🔇 Stops are not announced.** Make sure openOMSI is running and a trip is selected. Check the game connection in **Auto announcements**.
+
+**🗣️ Neural voice does not work.** Internet is required to generate a new phrase for the first time. If the service is unavailable, the app may use an installed Windows voice.
+
+**📁 Where are routes and settings stored?** In `%APPDATA%\BusVoiceProject`. User data is preserved during updates.
+
+**🐛 How do I report a bug or suggest an improvement?** Create an [issue](https://github.com/THEIGOREK/BusVoiceProject/issues). Feedback is welcome!
+
+## Security check
+<p align="center"><a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-file%20scanning-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal"></a></p>
+
+Builds are scanned with [VirusTotal](https://www.virustotal.com). Reports and SHA-256 checksums will be published in the [scan history](docs/VIRUSTOTAL.md) after a new build is added and the scan is completed. ✅
+
+## Support the developer
+<p align="center"><img src="../../screen_donate.jpg" alt="Support development" width="88%"></p>
+
+BusVoice PROJECT is a free, independently developed project. 🛠️ If you find it useful, you can support its continued development. Every contribution helps! ❤️
+
+- ☕ [Support via DonateX](https://donatex.gg/donate/theigorek)
+- 💳 [Support via Russian bank card](https://finance.ozon.ru/apps/sbp/ozonbankpay/019d7034-8849-7d34-b347-e2f3e74814d8)
+
+## Contact
+<p align="center"><img src="../../logo_256.png" alt="BusVoice PROJECT logo" width="112"></p>
+<p align="center">
+<a href="https://t.me/the_ig0rek"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://www.youtube.com/@THEIGOREK"><img src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://vk.ru/the_igorek"><img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK"></a>
+<a href="https://github.com/THEIGOREK"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
+<p align="center"><img src="../../screen_home.jpg" alt="BusVoice PROJECT" width="90%"></p>
+
+📣 Follow updates, watch videos, ask questions and keep up with the project!
+
+---
+<div align="center">**🚌 BusVoice PROJECT** · © THEIGOREK<br><i>🎶 Make every ride sound real!</i></div>
