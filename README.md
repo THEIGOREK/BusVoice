@@ -16,7 +16,7 @@
 
 <sub>📌 Текущая версия: **v0.4.0** · 💻 Windows 10 / 11</sub>
 
-[⬇️ Скачать последнюю версию](https://github.com/THEIGOREK/BusVoiceProject/releases/latest) · [🐛 Сообщить об ошибке](https://github.com/THEIGOREK/BusVoiceProject/issues)
+[⬇️ Скачать последнюю версию](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Сообщить об ошибке](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
 </div>
 
@@ -50,7 +50,7 @@
 
 <h2 align="center"><img src="assets/readme/heading_download.svg" width="100%" alt="Как скачать и запустить — анимированный заголовок"></h2>
 
-1. 🌐 Откройте страницу [последнего релиза](https://github.com/THEIGOREK/BusVoiceProject/releases/latest).
+1. 🌐 Откройте страницу [последнего релиза](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
 2. ⬇️ Скачайте **BusVoiceProject.exe** из раздела Assets.
 3. 📂 Создайте папку для программы, например `C:\BusVoice`, и поместите туда EXE.
 4. ▶️ Запустите `BusVoiceProject.exe`.
@@ -117,7 +117,7 @@
 В пользовательской папке приложения: `%APPDATA%\BusVoiceProject`. При обновлении пользовательские данные сохраняются. 💾
 
 **🐛 Как сообщить об ошибке или предложить улучшение?**  
-Создайте [обращение в Issues](https://github.com/THEIGOREK/BusVoiceProject/issues) и опишите ситуацию. Мы будем рады обратной связи! 💬
+Создайте [обращение в Issues](https://github.com/THEIGOREK/BusVoice-Project/issues) и опишите ситуацию. Мы будем рады обратной связи! 💬
 
 <h2 align="center"><img src="assets/readme/heading_security.svg" width="100%" alt="Проверка безопасности — анимированный заголовок"></h2>
 
