@@ -154,9 +154,6 @@ BusVoice PROJECT — бесплатный проект, который разв�
   <a href="https://vk.ru/the_igorek">
     <img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
   </a>
-  <a href="https://github.com/THEIGOREK">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
 </p>
 
 <p align="center">
