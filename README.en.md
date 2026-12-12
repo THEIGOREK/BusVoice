@@ -12,7 +12,7 @@
 
 <sub>📌 Current version: **v0.4.0** · 💻 Windows 10 / 11</sub>
 
-[⬇️ Download the latest version](https://github.com/THEIGOREK/BusVoiceProject/releases/latest) · [🐛 Report a bug](https://github.com/THEIGOREK/BusVoiceProject/issues)
+[⬇️ Download the latest version](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Report a bug](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
 ---
 
@@ -35,7 +35,7 @@
 <p align="center"><img src="themes.jpg" alt="Themes" width="96%"></p>
 
 ## Download and launch
-1. Open the [latest release](https://github.com/THEIGOREK/BusVoiceProject/releases/latest).
+1. Open the [latest release](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
 2. Download **BusVoiceProject.exe** from Assets.
 3. Create a folder such as `C:\BusVoice` and place the EXE there.
 4. Run `BusVoiceProject.exe`.
@@ -79,7 +79,7 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 
 **📁 Where are routes and settings stored?** In `%APPDATA%\BusVoiceProject`. User data is preserved during updates.
 
-**🐛 How do I report a bug or suggest an improvement?** Create an [issue](https://github.com/THEIGOREK/BusVoiceProject/issues). Feedback is welcome!
+**🐛 How do I report a bug or suggest an improvement?** Create an [issue](https://github.com/THEIGOREK/BusVoice-Project/issues). Feedback is welcome!
 
 ## Security check
 <p align="center"><a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-file%20scanning-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal"></a></p>
