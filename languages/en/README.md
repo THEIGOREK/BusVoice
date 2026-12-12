@@ -2,7 +2,7 @@
 
 **🎙️ Automatic stop announcements for openOMSI**
 
-[🇷🇺 Русский](languages/ru/README.md) · [🇬🇧 English](languages/en/README.md) · [🇺🇦 Українська](languages/uk/README.md)
+[🇷🇺 Русский](../ru/README.md) · [🇬🇧 English](README.md) · [🇺🇦 Українська](../uk/README.md)
 
 🗣️ Neural voices · 🔊 in-game announcements · 🗺️ custom routes and MP3 · 🎨 seasonal themes · 🔄 one-click updates
 
@@ -80,7 +80,7 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 ## Security check
 <p align="center"><a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-file%20scanning-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal"></a></p>
 
-Builds are scanned with [VirusTotal](https://www.virustotal.com). Reports and SHA-256 checksums will be published in the [scan history](docs/VIRUSTOTAL.md) after a new build is added and the scan is completed. ✅
+Builds are scanned with [VirusTotal](https://www.virustotal.com). Reports and SHA-256 checksums will be published in the [scan history](../../docs/VIRUSTOTAL.md) after a new build is added and the scan is completed. ✅
 
 ## Support the developer
 <p align="center"><img src="../../screen_donate.jpg" alt="Support development" width="88%"></p>

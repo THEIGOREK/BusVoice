@@ -1,12 +1,12 @@
 <div align="center">
 
-![BusVoice PROJECT](banner_readme_1280x320.jpg)
+![BusVoice PROJECT](../../banner_readme_1280x320.jpg)
 
 # 🚌 BusVoice PROJECT
 
 **🎙️ Автообъявление остановок для игры openOMSI**
 
-[🇷🇺 Русский](languages/ru/README.md) · [🇬🇧 English](languages/en/README.md) · [🇺🇦 Українська](languages/uk/README.md)
+[🇷🇺 Русский](README.md) · [🇬🇧 English](../en/README.md) · [🇺🇦 Українська](../uk/README.md)
 
 🗣️ Нейроголос · 🔊 озвучка прямо из игры · 🗺️ свои маршруты и MP3 · 🎨 сезонное оформление · 🔄 обновления в один клик
 
@@ -121,7 +121,7 @@
   <a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-проверка%20файлов-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal — проверка файлов"></a>
 </p>
 
-🔍 Сборки проекта проверяются через [VirusTotal](https://www.virustotal.com). Отчёты и контрольные суммы SHA-256 будут публиковаться в [истории проверок](docs/VIRUSTOTAL.md) после появления новой сборки в репозитории и выполнения проверки. ✅
+🔍 Сборки проекта проверяются через [VirusTotal](https://www.virustotal.com). Отчёты и контрольные суммы SHA-256 будут публиковаться в [истории проверок](../../docs/VIRUSTOTAL.md) после появления новой сборки в репозитории и выполнения проверки. ✅
 
 <h2 align="center"><img src="../../assets/readme/heading_support.svg" width="100%" alt="Поддержать автора — анимированный заголовок"></h2>
 

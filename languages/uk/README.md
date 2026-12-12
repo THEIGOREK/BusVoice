@@ -2,7 +2,7 @@
 
 **🎙️ Автоматичне оголошення зупинок для гри openOMSI**
 
-[🇷🇺 Русский](languages/ru/README.md) · [🇬🇧 English](languages/en/README.md) · [🇺🇦 Українська](languages/uk/README.md)
+[🇷🇺 Русский](../ru/README.md) · [🇬🇧 English](../en/README.md) · [🇺🇦 Українська](README.md)
 
 🗣️ Нейроголоси · 🔊 озвучення безпосередньо в грі · 🗺️ власні маршрути та MP3 · 🎨 сезонне оформлення · 🔄 оновлення в один клік
 
@@ -80,7 +80,7 @@
 ## Перевірка безпеки
 <p align="center"><a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-перевірка%20файлів-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal"></a></p>
 
-Збірки проєкту перевіряються через [VirusTotal](https://www.virustotal.com). Звіти та контрольні суми SHA-256 публікуватимуться в [історії перевірок](docs/VIRUSTOTAL.md) після появи нової збірки та завершення перевірки. ✅
+Збірки проєкту перевіряються через [VirusTotal](https://www.virustotal.com). Звіти та контрольні суми SHA-256 публікуватимуться в [історії перевірок](../../docs/VIRUSTOTAL.md) після появи нової збірки та завершення перевірки. ✅
 
 ## Підтримати автора
 <p align="center"><img src="../../screen_donate.jpg" alt="Підтримка розробки" width="88%"></p>
