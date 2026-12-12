@@ -23,7 +23,7 @@
 ✨ Программа создана для тех, кто хочет сделать поездки в openOMSI более реалистичными — с голосовым сопровождением, собственными маршрутами и приятным оформлением.
 
 <p align="center">
-  <img src="readme-gifs/screen_home.gif" alt="Главное окно BusVoice PROJECT — анимированное изображение" width="92%">
+  <img src="screen_home.jpg" alt="Главное окно BusVoice PROJECT — анимированное изображение" width="92%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_features.svg" width="100%" alt="Возможности — анимированный заголовок"></h2>
@@ -39,7 +39,7 @@
 - 🌍 **Три языка интерфейса.** Русский, украинский и английский.
 
 <p align="center">
-  <img src="readme-gifs/themes.gif" alt="Темы оформления BusVoice PROJECT — анимированное изображение" width="96%">
+  <img src="themes.jpg" alt="Темы оформления BusVoice PROJECT — анимированное изображение" width="96%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_download.svg" width="100%" alt="Как скачать и запустить — анимированный заголовок"></h2>
@@ -59,7 +59,7 @@
 4. 🎧 Начните поездку: программа сама будет объявлять текущую и следующую остановки.
 
 <p align="center">
-  <img src="readme-gifs/screen_auto.gif" alt="Раздел автоматического объявления остановок — анимированное изображение" width="90%">
+  <img src="screen_auto.jpg" alt="Раздел автоматического объявления остановок — анимированное изображение" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_routes.svg" width="100%" alt="Свои маршруты и озвучка — анимированный заголовок"></h2>
@@ -67,7 +67,7 @@
 В разделе **«Маршруты»** можно создать карту и маршрут, добавить остановки и назначить им собственные MP3-файлы. 🎵 Перетащите аудиофайлы в окно программы — она подберёт их по названию. Если своей записи нет, остановку озвучит выбранный голос. 🗣️
 
 <p align="center">
-  <img src="readme-gifs/screen_routes.gif" alt="Редактор маршрутов — анимированное изображение" width="90%">
+  <img src="screen_routes.jpg" alt="Редактор маршрутов — анимированное изображение" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_voice.svg" width="100%" alt="Голос и настройки — анимированный заголовок"></h2>
@@ -75,7 +75,7 @@
 В настройках можно выбрать язык и голос озвучивания, отрегулировать звук и поведение программы. ⚙️ Нейроголос Microsoft требует подключения к интернету при первой генерации новой фразы; готовые фразы сохраняются для дальнейшего использования. 💾
 
 <p align="center">
-  <img src="readme-gifs/screen_settings.gif" alt="Настройки BusVoice PROJECT — анимированное изображение" width="90%">
+  <img src="screen_settings.jpg" alt="Настройки BusVoice PROJECT — анимированное изображение" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_updates.svg" width="100%" alt="Обновления программы — анимированный заголовок"></h2>
@@ -83,7 +83,7 @@
 Когда доступна новая версия, на кнопке **«Обновить»** появляется красная точка. 🔴 Откройте раздел обновления и нажмите соответствующую кнопку — программа загрузит обновление и перезапустится. 🚀
 
 <p align="center">
-  <img src="readme-gifs/screen_update.gif" alt="Раздел обновления программы — анимированное изображение" width="90%">
+  <img src="screen_update.jpg" alt="Раздел обновления программы — анимированное изображение" width="90%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_appearance.svg" width="100%" alt="Оформление — анимированный заголовок"></h2>
@@ -91,14 +91,14 @@
 Выбирайте сезонное, стандартное или праздничное оформление. ❄️ В праздничной теме используются декоративные огни и снегопад; также доступен режим для лучшей читаемости. ✨
 
 <p align="center">
-  <img src="readme-gifs/screen_appearance.gif" alt="Выбор оформления — анимированное изображение" width="48%">
-  <img src="readme-gifs/screen_holiday.gif" alt="Праздничное оформление — анимированное изображение" width="48%">
+  <img src="screen_appearance.jpg" alt="Выбор оформления — анимированное изображение" width="48%">
+  <img src="screen_holiday.jpg" alt="Праздничное оформление — анимированное изображение" width="48%">
 </p>
 
 <h2 align="center"><img src="assets/readme/heading_faq.svg" width="100%" alt="Частые вопросы — анимированный заголовок"></h2>
 
 <p align="center">
-  <img src="readme-gifs/screen_auto.gif" alt="Автоматическое объявление остановок — анимированное изображение" width="88%">
+  <img src="screen_auto.jpg" alt="Автоматическое объявление остановок — анимированное изображение" width="88%">
 </p>
 
 **🔇 Программа не объявляет остановки.**  
@@ -124,13 +124,13 @@
 <h2 align="center"><img src="assets/readme/heading_support.svg" width="100%" alt="Поддержать автора — анимированный заголовок"></h2>
 
 <p align="center">
-  <img src="readme-gifs/screen_donate.gif" alt="Поддержка разработки BusVoice PROJECT — анимированное изображение" width="88%">
+  <img src="screen_donate.jpg" alt="Поддержка разработки BusVoice PROJECT — анимированное изображение" width="88%">
 </p>
 
 BusVoice PROJECT — бесплатный проект, который развивается самостоятельно. 🛠️ Если программа вам понравилась и оказалась полезной, вы можете поддержать дальнейшую разработку. Любая поддержка помогает уделять проекту больше времени! ❤️
 
 - ☕ [Поддержать через DonateX](https://donatex.gg/donate/theigorek)
-- 💬 [Связаться с автором в Telegram](https://t.me/the_ig0rek)
+- 💳 [На Банковскую карту РФ](https://finance.ozon.ru/apps/sbp/ozonbankpay/019d7034-8849-7d34-b347-e2f3e74814d8)
 
 <h2 align="center"><img src="assets/readme/heading_contact.svg" width="100%" alt="Связь — анимированный заголовок"></h2>
 
@@ -154,7 +154,7 @@ BusVoice PROJECT — бесплатный проект, который разв�
 </p>
 
 <p align="center">
-  <img src="readme-gifs/screen_home.gif" alt="Анимированная иллюстрация BusVoice PROJECT" width="90%">
+  <img src="screen_home.jpg" alt="Анимированная иллюстрация BusVoice PROJECT" width="90%">
 </p>
 
 📣 Подписывайтесь на обновления, смотрите видео, задавайте вопросы и следите за развитием проекта! Буду рад вашим отзывам и предложениям. 💬
