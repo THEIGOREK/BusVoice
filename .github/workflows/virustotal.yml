@@ -1,11 +1,11 @@
 name: VirusTotal
 
-# При каждом обновлении (новый update.zip или установщик) файлы отправляются на VirusTotal,
+# При каждом обновлении новой программы BusVoiceProject.exe файл отправляется на VirusTotal,
 # а результат записывается на страницу docs/VIRUSTOTAL.md.
 on:
   push:
     branches: [main]
-    paths: [BusVoiceProject.exe, update.zip, PROJECT_VERSION, .github/scripts/vt_scan.py, .github/workflows/virustotal.yml]
+    paths: [BusVoiceProject.exe, PROJECT_VERSION, .github/scripts/vt_scan.py, .github/workflows/virustotal.yml]
   workflow_dispatch:
 
 permissions:
