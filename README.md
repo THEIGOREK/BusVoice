@@ -135,15 +135,31 @@ BusVoice PROJECT — бесплатный проект, который разв�
 ## 📬 Связь
 
 <p align="center">
-  <img src="logo_256.png" alt="Логотип BusVoice PROJECT" width="128">
+  <img src="logo_256.png" alt="Логотип BusVoice PROJECT" width="112">
 </p>
 
-📣 Следите за проектом, смотрите обновления и задавайте вопросы на удобной площадке:
+<p align="center">
+  <a href="https://t.me/the_ig0rek">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+  <a href="https://www.youtube.com/@THEIGOREK">
+    <img src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  <a href="https://vk.ru/the_igorek">
+    <img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
+  </a>
+  <a href="https://github.com/THEIGOREK">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
-- ✈️ [Telegram](https://t.me/the_ig0rek)
-- ▶️ [YouTube](https://www.youtube.com/@THEIGOREK)
-- 💙 [VK](https://vk.ru/the_igorek)
-- 💻 [GitHub](https://github.com/THEIGOREK)
+<p align="center">
+  <a href="https://github.com/THEIGOREK/BusVoiceProject">
+    <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=18&pause=1100&color=2F9CF4&center=true&vCenter=true&width=620&lines=BusVoice+PROJECT;Автообъявления+остановок+в+openOMSI;Нейроголос%2C+маршруты+и+свои+MP3;Пусть+каждая+поездка+звучит+по-настоящему!" alt="Анимированная надпись BusVoice PROJECT">
+  </a>
+</p>
+
+📣 Подписывайтесь на обновления, смотрите видео, задавайте вопросы и следите за развитием проекта! Буду рад вашим отзывам и предложениям. 💬
 
 ---
 
