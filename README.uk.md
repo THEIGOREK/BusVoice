@@ -91,7 +91,7 @@
 
 BusVoice PROJECT — безкоштовний проєкт, який розвивається самостійно. 🛠️ Якщо програма вам корисна, ви можете підтримати її подальшу розробку. Будь-яка підтримка допомагає! ❤️
 
-- ☕ [Підтримати через DonateX](https://donatex.gg/donate/theigorek)
+- 💲 [Підтримати через DonateX](https://donatex.gg/donate/theigorek)
 - 💳 [На банківську картку РФ](https://finance.ozon.ru/apps/sbp/ozonbankpay/019d7034-8849-7d34-b347-e2f3e74814d8)
 
 ## Зв'язок
