@@ -1,11 +1,11 @@
-name: Release
+name: Build and publish release
 
-# При каждой новой версии (обновился update.json) автоматически создаёт/обновляет Release с этой
-# версией. Сам файл для игроков (BusVoice_Portable.zip) кладёт в него workflow "Portable".
+# A release is made simply by changing VERSION in app/version.py and pushing to main.
 on:
   push:
     branches: [main]
-    paths: [update.json]
+    paths:
+      - app/version.py
   workflow_dispatch:
 
 permissions:
@@ -13,22 +13,30 @@ permissions:
 
 jobs:
   release:
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Publish release
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build player package
+        run: python build_player.py
+      - name: Publish GitHub Release
+        shell: pwsh
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
         run: |
-          VER=$(jq -r .version update.json)
-          NOTES=$(jq -r '.notes // ""' update.json)
-          TAG="v$VER"
-          if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release edit "$TAG" --title "$VER" --notes "$NOTES" --latest
-          else
-            gh release create "$TAG" --title "$VER" --notes "$NOTES" --target main --latest
-          fi
-          # в релизе остаётся только портативная версия: лишнее удаляем
-          for A in $(gh release view "$TAG" --json assets --jq '.assets[].name'); do
-            if [ "$A" != "BusVoice_Portable.zip" ]; then gh release delete-asset "$TAG" "$A" -y; fi
-          done
+          $version = python tools/get_version.py
+          $tag = "v$version"
+          $notes = "Automatic release $tag"
+          if (Test-Path CHANGELOG.md) {
+            $all = Get-Content CHANGELOG.md -Raw -Encoding UTF8
+            $match = [regex]::Match($all, "(?ms)^## v?$([regex]::Escape($version))\s*\r?\n(.*?)(?=^## |\z)")
+            if ($match.Success) { $notes = $match.Groups[1].Value.Trim() }
+          }
+          if (gh release view $tag 2>$null) {
+            gh release edit $tag --title "BusVoice PROJECT $tag" --notes $notes --latest
+            gh release upload $tag dist/BusVoiceProject.exe --clobber
+          } else {
+            gh release create $tag dist/BusVoiceProject.exe --target $env:GITHUB_SHA --title "BusVoice PROJECT $tag" --notes $notes --latest
+          }

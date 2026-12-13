@@ -1,0 +1,4 @@
+Pillow
+edge-tts
+miniaudio
+yt-dlp
