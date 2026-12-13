@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Отправляет новую сборку BusVoiceProject.exe в VirusTotal и обновляет страницу docs/VIRUSTOTAL.md."""
-import hashlib, json, os, sys, time, uuid, datetime, urllib.request, urllib.error
+import hashlib, json, os, sys, time, uuid, datetime, urllib.request
 
 KEY = os.environ.get("VT_API_KEY", "").strip()
 API = "https://www.virustotal.com/api/v3"
@@ -31,17 +31,19 @@ def upload(path):
     url = API + "/files"
     if size > 32 * 1024 * 1024:
         url = req("GET", API + "/files/upload_url")["data"]
-    b = uuid.uuid4().hex
-    body = (f"--{b}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{os.path.basename(path)}\"\r\n"
-            "Content-Type: application/octet-stream\r\n\r\n").encode() + open(path, "rb").read() + f"\r\n--{b}--\r\n".encode()
-    return req("POST", url, body, {"content-type": "multipart/form-data; boundary=" + b})["data"]["id"]
+    boundary = uuid.uuid4().hex
+    with open(path, "rb") as f:
+        file_data = f.read()
+    body = (f"--{boundary}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"{os.path.basename(path)}\"\r\n"
+            "Content-Type: application/octet-stream\r\n\r\n").encode() + file_data + f"\r\n--{boundary}--\r\n".encode()
+    return req("POST", url, body, {"content-type": "multipart/form-data; boundary=" + boundary})["data"]["id"]
 
 
-def wait(aid):
+def wait(analysis_id):
     for _ in range(60):
-        a = req("GET", API + "/analyses/" + aid)["data"]["attributes"]
-        if a.get("status") == "completed":
-            return a["stats"]
+        attrs = req("GET", API + "/analyses/" + analysis_id)["data"]["attributes"]
+        if attrs.get("status") == "completed":
+            return attrs["stats"]
         time.sleep(20)
     raise SystemExit("VirusTotal не завершил проверку вовремя")
 
@@ -49,57 +51,59 @@ def wait(aid):
 def main():
     if not KEY:
         sys.exit("Не задан секрет VT_API_KEY (Settings → Secrets and variables → Actions)")
-    ver = open("PROJECT_VERSION", encoding="utf-8").read().strip()
+    ver = os.environ.get("VT_RELEASE_TAG", "").strip().removeprefix("v")
+    if not ver:
+        ver = open("PROJECT_VERSION", encoding="utf-8").read().strip()
     hist = json.load(open(HIST, encoding="utf-8")) if os.path.exists(HIST) else []
-    now = datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     for fn in FILES:
         if not os.path.exists(fn):
+            raise SystemExit(f"Файл для проверки не найден: {fn}")
+        file_hash = sha256(fn)
+        if any(e["sha256"] == file_hash and e.get("done") for e in hist):
+            print("Уже проверено, пропускаю:", fn, file_hash)
             continue
-        sh = sha256(fn)
-        if any(e["sha256"] == sh and e.get("done") for e in hist):
-            continue
-        print("Проверяю", fn, sh)
-        st = wait(upload(fn))
-        mal, sus = st.get("malicious", 0), st.get("suspicious", 0)
-        total = sum(st.get(k, 0) for k in ("malicious", "suspicious", "undetected", "harmless"))
+        print("Проверяю", fn, file_hash)
+        stats = wait(upload(fn))
+        malicious, suspicious = stats.get("malicious", 0), stats.get("suspicious", 0)
+        total = sum(stats.get(k, 0) for k in ("malicious", "suspicious", "undetected", "harmless"))
         hist = [e for e in hist if not (e["version"] == ver and e["file"] == fn)]
-        hist.append({"version": ver, "file": fn, "sha256": sh, "malicious": mal, "suspicious": sus,
-                     "total": total, "date": now, "done": True})
-        print(fn, "→", mal, "вредоносных,", sus, "подозрительных из", total)
+        hist.append({"version": ver, "file": fn, "sha256": file_hash, "malicious": malicious,
+                     "suspicious": suspicious, "total": total, "date": now, "done": True})
+        print(fn, "→", malicious, "вредоносных,", suspicious, "подозрительных из", total)
     json.dump(hist, open(HIST, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     render(hist)
 
 
-def vkey(v):
-    return tuple(int(x) if x.isdigit() else 0 for x in v.split("."))
+def vkey(version):
+    return tuple(int(x) if x.isdigit() else 0 for x in version.split("."))
 
 
 def render(hist):
     rows = sorted(hist, key=lambda e: (vkey(e["version"]), e["file"]), reverse=True)
     out = ["# 🛡 Проверка на вирусы (VirusTotal)", "",
-           "Каждая новая сборка BusVoiceProject.exe автоматически отправляется на [VirusTotal](https://www.virustotal.com) "
-           "(70+ антивирусных движков) прямо из GitHub Actions, без участия автора. Нажмите на версию, чтобы открыть отчёт VirusTotal "
+           "Каждый опубликованный релиз BusVoiceProject.exe автоматически отправляется на [VirusTotal](https://www.virustotal.com) "
+           "(70+ антивирусных движков) через GitHub Actions. Нажмите на версию, чтобы открыть отчёт VirusTotal "
            "и сверить хеш SHA-256 со своим файлом.", "",
            "| Версия | Файл | Результат | Проверено | SHA-256 |", "|---|---|---|---|---|"]
     for e in rows:
         link = "https://www.virustotal.com/gui/file/" + e["sha256"]
-        res = "✅ чисто" if e["malicious"] == 0 and e["suspicious"] == 0 else f"⚠️ {e['malicious']} + {e['suspicious']}"
-        out.append(f"| [**{e['version']}**]({link}) | `{e['file']}` | {res} ({e['malicious']}/{e['total']}) | {e['date']} | `{e['sha256'][:16]}…` |")
+        result = "✅ чисто" if e["malicious"] == 0 and e["suspicious"] == 0 else f"⚠️ {e['malicious']} + {e['suspicious']}"
+        out.append(f"| [**{e['version']}**]({link}) | {e['file']} | {result} ({e['malicious']}/{e['total']}) | {e['date']} | {e['sha256'][:16]}… |")
     out += ["", "## Как проверить самому", "",
-            "1. Скачайте файл и посчитайте хеш: `certutil -hashfile BusVoice_Portable.zip SHA256` (Windows PowerShell: `Get-FileHash`).",
+            "1. Скачайте BusVoiceProject.exe и посчитайте SHA-256 командой Get-FileHash .\\BusVoiceProject.exe -Algorithm SHA256.",
             "2. Откройте ссылку нужной версии в таблице — хеш на странице VirusTotal должен совпасть.",
-            "3. Исходный код проверки — [`.github/scripts/vt_scan.py`](../.github/scripts/vt_scan.py), запуск — [`virustotal.yml`](../.github/workflows/virustotal.yml).", "",
+            "3. Исходный код проверки: [vt_scan.py](../.github/scripts/vt_scan.py), workflow: [virustotal.yml](../.github/workflows/virustotal.yml).", "",
             "> Единичные срабатывания малоизвестных антивирусов на упакованные программы (в том числе на Python-приложения) бывают ложными. "
             "Если вы видите срабатывание — напишите в Issues, разберёмся.", ""]
     open(PAGE, "w", encoding="utf-8").write("\n".join(out))
-    # та же таблица — прямо на главной странице (между маркерами в README.md)
     table = "\n".join(out[out.index("| Версия | Файл | Результат | Проверено | SHA-256 |"):out.index("## Как проверить самому") - 1])
     if os.path.exists(README):
-        t = open(README, encoding="utf-8").read()
-        a, b = "<!-- VT:START -->", "<!-- VT:END -->"
-        if a in t and b in t:
-            t = t[:t.index(a) + len(a)] + "\n" + table + "\n" + t[t.index(b):]
-            open(README, "w", encoding="utf-8").write(t)
+        readme = open(README, encoding="utf-8").read()
+        start, end = "<!-- VT:START -->", "<!-- VT:END -->"
+        if start in readme and end in readme:
+            readme = readme[:readme.index(start) + len(start)] + "\n" + table + "\n" + readme[readme.index(end):]
+            open(README, "w", encoding="utf-8").write(readme)
 
 
 if __name__ == "__main__":
