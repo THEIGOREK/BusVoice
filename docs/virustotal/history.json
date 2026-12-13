@@ -1,1 +1,12 @@
-[]
+[
+ {
+  "version": "0.5.1",
+  "file": "BusVoiceProject.exe",
+  "sha256": "e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649",
+  "malicious": 3,
+  "suspicious": 0,
+  "total": 68,
+  "date": "2026-12-13 12:54 UTC",
+  "done": true
+ }
+]
