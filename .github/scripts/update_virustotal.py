@@ -15,7 +15,7 @@ REPO = os.environ["GITHUB_REPOSITORY"]
 TAG = os.environ.get("RELEASE_TAG", "").strip()
 SCAN_ALL = os.environ.get("SCAN_ALL_RELEASES", "").lower() == "true"
 GH_TOKEN = os.environ.get("GITHUB_TOKEN", "")
-VT_KEY = os.environ.get("VIRUSTOTAL_API_KEY", "")
+VT_KEY = os.environ.get("VIRUSTOTAL_API_KEY") or os.environ.get("VT_API_KEY", "")
 if not TAG and not SCAN_ALL:
     raise SystemExit("Missing release tag. Set SCAN_ALL_RELEASES=true to scan all published releases.")
 if not VT_KEY:
@@ -50,6 +50,7 @@ if not releases:
 
 def scan(asset, release):
     name = asset["name"]
+    release_url = release["html_url"]
     tmp = ROOT / ".virustotal-upload.tmp"
     response = requests.get(asset["browser_download_url"], stream=True, timeout=240)
     response.raise_for_status()
