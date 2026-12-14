@@ -87,9 +87,14 @@
 **🐛 Як повідомити про помилку чи запропонувати покращення?** Створіть [звернення в Issues](https://github.com/THEIGOREK/BusVoice-Project/issues). Будемо раді вашим відгукам!
 
 <h2 align="center"><img src="assets/readme/uk/heading_security.svg" width="100%" alt="Перевірка безпеки"></h2>
-<p align="center"><a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-перевірка%20файлів-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal"></a></p>
 
-Збірки проєкту перевіряються через [VirusTotal](https://www.virustotal.com). Звіти та контрольні суми SHA-256 публікуватимуться в [історії перевірок](docs/VIRUSTOTAL.md) після появи нової збірки та завершення перевірки. ✅
+<!-- VT_REPORT_START -->
+| Реліз | Файл | Результат VirusTotal | Перевірено | SHA-256 |
+|---|---|---:|---|---|
+| [v0.5.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe) | ⚠️ **3 + 0** (3/68) · [Звіт](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) | 2026-12-13 12:54 UTC | `e713cedbb983b58c…` |
+
+<sub>3 — виявлення Malicious, 0 — Suspicious. Відкрийте звіт і звірте SHA-256 завантаженого файлу.</sub>
+<!-- VT_REPORT_END -->
 
 <h2 align="center"><img src="assets/readme/uk/heading_support.svg" width="100%" alt="Підтримати автора"></h2>
 <p align="center"><img src="screen_donate.jpg" alt="Підтримка розробки" width="88%"></p>
