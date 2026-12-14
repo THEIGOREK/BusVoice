@@ -122,13 +122,13 @@
 <h2 align="center"><img src="assets/readme/heading_security.svg" width="100%" alt="Проверка безопасности — анимированный заголовок"></h2>
 
 <!-- VT_REPORT_START -->
-| Релиз | Файл | Результат | Проверено | SHA-256 |
+| Релиз | Файл | Результат VirusTotal | Проверено | SHA-256 |
 |---|---|---:|---|---|
-| [v0.5.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe) | ⚠️ **3 + 0** (3/68) · [Отчёт](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) | 2026-12-13 12:54 UTC | `e713cedbb983b58c…` |
+| [v0.6.0](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.6.0) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.6.0/BusVoiceProject.exe) | ⚠️ **3 + 0** (3/73) · [Отчёт](https://www.virustotal.com/gui/file/f1618a5803c7265018ffc8f37032f5dcdd7c767815fef777bd6a07babe94d3bd) | 2026-12-14 13:23 UTC | [f1618a5803c7265018…](https://www.virustotal.com/gui/file/f1618a5803c7265018ffc8f37032f5dcdd7c767815fef777bd6a07babe94d3bd) |
+| [v0.5.2](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.2) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.2/BusVoiceProject.exe) | ⚠️ **2 + 0** (2/73) · [Отчёт](https://www.virustotal.com/gui/file/71719786bbc16a0bc414c6acfa1aea60c397d989995b368ae97af2c062f948b8) | 2026-12-14 13:25 UTC | [71719786bbc16a0bc4…](https://www.virustotal.com/gui/file/71719786bbc16a0bc414c6acfa1aea60c397d989995b368ae97af2c062f948b8) |
+| [v0.5.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe) | ⚠️ **3 + 0** (3/73) · [Отчёт](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) | 2026-12-14 13:25 UTC | [e713cedbb983b58c20…](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) |
 
-<sub>3 — обнаружения Malicious, 0 — Suspicious. Откройте отчёт для подробностей и сверяйте SHA-256 своего файла.</sub>
-
-[Полная история проверок и инструкции](docs/VIRUSTOTAL.md).
+[Полная история проверок и инструкции](docs/VIRUSTOTAL.md)
 <!-- VT_REPORT_END -->
 
 
