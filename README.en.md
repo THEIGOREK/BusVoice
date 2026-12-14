@@ -99,12 +99,7 @@ BusVoice PROJECT is a free, independently developed project. 🛠️ If you find
 - 💲 [Support via DonateX](https://donatex.gg/donate/theigorek)
 - 💳 [Support via Russian bank card](https://finance.ozon.ru/apps/sbp/ozonbankpay/019d7034-8849-7d34-b347-e2f3e74814d8)
 
-<h2 align="center"><img src="assets/readme/en/heading_contact.svg" width="100%" alt="Contact"></h2>
-<p align="center">
-  <img src="assets/readme/social_holiday.svg" alt="BusVoice PROJECT festive garland" width="100%">
-</p>
-
-<p align="center">
+<h2 align="center"><img src="assets/readme/en/heading_contact.svg" width="100%" alt="Contact"></h2><p align="center">
   <img src="logo_256.png" alt="BusVoice PROJECT logo" width="112">
 </p>
 
