@@ -34,7 +34,20 @@ def get_metric(name):
 
 views, unique_views = get_metric("views")
 clones, unique_clones = get_metric("clones")
-updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M")
+
+releases_response = session.get(f"https://api.github.com/repos/{REPO}/releases?per_page=100", timeout=30)
+releases_response.raise_for_status()
+releases = releases_response.json()
+exe_releases = []
+for release in releases:
+    exe_assets = [asset for asset in release.get("assets", []) if asset.get("name", "").lower().endswith(".exe")]
+    if exe_assets:
+        exe_releases.append((release.get("tag_name", "release"), sum(int(asset.get("download_count", 0)) for asset in exe_assets)))
+total_exe_downloads = sum(count for _, count in exe_releases)
+release_breakdown_ru = " · ".join(f"{tag}: {count:,}" for tag, count in exe_releases) or "Пока нет опубликованных EXE"
+release_breakdown_en = " · ".join(f"{tag}: {count:,}" for tag, count in exe_releases) or "No EXE releases yet"
+release_breakdown_uk = " · ".join(f"{tag}: {count:,}" for tag, count in exe_releases) or "Поки немає опублікованих EXE"
 
 blocks = {
     "README.md": (
