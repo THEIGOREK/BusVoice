@@ -11,7 +11,7 @@
   <a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-475569?style=for-the-badge" alt="Русский"></a>
   <a href="README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7-English-475569?style=for-the-badge" alt="English"></a>
   <a href="README.uk.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%A6-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-2563EB?style=for-the-badge" alt="Українська"></a>
-</p>
+</p>\n\n<h2 align="center">⭐ Рейтинг проєкту</h2>\n\n<p align="center">\n  <a href="https://github.com/THEIGOREK/BusVoice-Project/stargazers"><img src="https://img.shields.io/github/stars/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>\n  <a href="https://github.com/THEIGOREK/BusVoice-Project/network/members"><img src="https://img.shields.io/github/forks/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Forks" alt="GitHub forks"></a>\n  <a href="https://github.com/THEIGOREK/BusVoice-Project/watchers"><img src="https://img.shields.io/github/watchers/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Watchers" alt="GitHub watchers"></a>\n</p>\n\n<p align="center"><sub>Кількість зірок показує підтримку проєкту спільнотою. Натисніть значок, щоб поставити свою зірку.</sub></p>\n
 
 🗣️ Нейроголоси · 🔊 озвучення безпосередньо в грі · 🗺️ власні маршрути та MP3 · 🎨 сезонне оформлення · 🔄 оновлення в один клік
 
@@ -104,16 +104,7 @@
 
 <p align="center"><img src="assets/readme/statistics-banner.svg" alt="Statistics of the project" width="100%"></p>
 
-| Показник | Значення |
-|---|---:|
-| ⬇️ Завантаження EXE загалом | **9** |
-| v0.6.0 | 5 |
-| v0.5.2 | 3 |
-| v0.5.1 | 1 |
-| 👀 Перегляди сторінки проєкту | Лише власнику GitHub |
-| 🔁 Копіювання вихідного коду (клонування Git) | Лише власнику GitHub |
-
-<sub>**Що означають показники:** перегляди — скільки разів відкривали сторінку репозиторію; клонування — скільки разів копіювали вихідний код проєкту на комп’ютер через Git (це не завантаження EXE). GitHub показує ці дві метрики лише власнику репозиторію в [Insights → Traffic](https://github.com/THEIGOREK/BusVoice-Project/graphs/traffic), за останні 14 днів. Тому точні значення тут публічно не відображаються. Завантаження EXE рахуються окремо за статистикою файлів релізів.</sub>
+<!-- TRAFFIC_STATS_START -->\n| 👀 Перегляди сторінки проєкту (14 днів) | Очікує налаштування TRAFFIC_TOKEN | — унікальні відвідувачі |\n| 🔁 Клонування вихідного коду (14 днів) | Очікує налаштування TRAFFIC_TOKEN | — унікальні клони |\n\n<sub>Перегляди — відкриття сторінки репозиторію; клонування — копіювання вихідного коду через Git, а не завантаження EXE. Дані GitHub оновлюються щодня та охоплюють останні 14 днів.</sub>\n<!-- TRAFFIC_STATS_END -->
 
 <h2 align="center"><img src="assets/readme/uk/heading_support.svg" width="100%" alt="Підтримати автора"></h2>
 <p align="center"><img src="screen_donate.jpg" alt="Підтримка розробки" width="88%"></p>
