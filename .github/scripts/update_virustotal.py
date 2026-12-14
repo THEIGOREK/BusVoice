@@ -136,7 +136,13 @@ def table(records, lang):
     rows = ["| " + " | ".join(labels[:4] + ("SHA-256",)) + " |", "|---|---|---:|---|---|"]
     for row in sorted(records, key=lambda x: (x.get("tag", ""), x.get("name", "")), reverse=True):
         detected = row["malicious"] + row["suspicious"]
-        result = f"⚠️ **{row['malicious']} + {row['suspicious']}** ({detected}/{row['engines']})"
+        if row["malicious"] > 0:
+            indicator = "🔴"
+        elif row["suspicious"] > 0:
+            indicator = "🟡"
+        else:
+            indicator = "🟢"
+        result = f"{indicator} **{row['malicious']} + {row['suspicious']}** ({detected}/{row['engines']})"
         rows.append(
             f"| [{row['tag']}]({row['release_url']}) "
             f"| [{row['name']}]({row['asset_url']}) "
@@ -144,8 +150,13 @@ def table(records, lang):
             f"| {row['checked']} "
             f"| [{row['sha256'][:18]}…]({row['report_url']}) |"
         )
+    legends = {
+        "ru": "🟢 0 обнаружений · 🟡 Есть подозрительные результаты · 🔴 Есть обнаружения угроз. Результаты антивирусных движков не являются окончательным доказательством заражения; возможны ложные срабатывания.",
+        "en": "🟢 0 detections · 🟡 Suspicious results · 🔴 Malicious detections. Antivirus engine results are not definitive proof of infection; false positives are possible.",
+        "uk": "🟢 0 виявлень · 🟡 Є підозрілі результати · 🔴 Є виявлення загроз. Результати антивірусних рушіїв не є остаточним доказом зараження; можливі хибні спрацювання.",
+    }
     history_link = {"ru": "[Полная история проверок и инструкции](docs/VIRUSTOTAL.md)", "en": "[Full scan history and instructions](docs/VIRUSTOTAL.md)", "uk": "[Повна історія перевірок та інструкції](docs/VIRUSTOTAL.md)"}[lang]
-    return "\n".join(rows) + "\n\n" + history_link
+    return "\n".join(rows) + "\n\n" + legends[lang] + "\n\n" + history_link
 
 def replace_block(text, start, end, body):
     pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.S)
