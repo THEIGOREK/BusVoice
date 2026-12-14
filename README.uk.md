@@ -99,12 +99,7 @@ BusVoice PROJECT — безкоштовний проєкт, який розви�
 - 💲 [Підтримати через DonateX](https://donatex.gg/donate/theigorek)
 - 💳 [На банківську картку РФ](https://finance.ozon.ru/apps/sbp/ozonbankpay/019d7034-8849-7d34-b347-e2f3e74814d8)
 
-<h2 align="center"><img src="assets/readme/uk/heading_contact.svg" width="100%" alt="Зв'язок"></h2>
-<p align="center">
-  <img src="assets/readme/social_holiday.svg" alt="Новорічна гірлянда BusVoice PROJECT" width="100%">
-</p>
-
-<p align="center">
+<h2 align="center"><img src="assets/readme/uk/heading_contact.svg" width="100%" alt="Зв'язок"></h2><p align="center">
   <img src="logo_256.png" alt="Логотип BusVoice PROJECT" width="112">
 </p>
 
