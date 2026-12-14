@@ -116,7 +116,16 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 <p align="center"><img src="assets/readme/statistics-banner.svg" alt="Statistics of the project" width="100%"></p>
 
 <!-- TRAFFIC_STATS_START -->
-| Metric | Value | Details |\n|---|---:|---|\n| ⬇️ Total EXE downloads | **9** | From release asset statistics |\n| v0.6.0 | 5 | EXE downloads |\n| v0.5.2 | 3 | EXE downloads |\n| v0.5.1 | 1 | EXE downloads |\n| 👀 Repository page views (14 days) | Waiting for TRAFFIC_TOKEN | Unique visitors will appear after setup |\n| 🔁 Source code clones (14 days) | Waiting for TRAFFIC_TOKEN | Unique cloners will appear after setup |\n\n<sub>Views are visits to the repository page; clones are copies of the source code via Git, not EXE downloads. After the GitHub token is connected, these metrics will update daily and show the latest 14 days.</sub>
+| Metric | Value | Details |
+|---|---:|---|
+| ⬇️ Total EXE downloads | **9** | From release asset statistics |
+| v0.6.0 | 5 | EXE downloads |
+| v0.5.2 | 3 | EXE downloads |
+| v0.5.1 | 1 | EXE downloads |
+| 👀 Repository page views (14 days) | Waiting for TRAFFIC_TOKEN | Unique visitors will appear after setup |
+| 🔁 Source code clones (14 days) | Waiting for TRAFFIC_TOKEN | Unique cloners will appear after setup |
+
+<sub>Views are visits to the repository page; clones are copies of the source code via Git, not EXE downloads. After the GitHub token is connected, these metrics will update daily and show the latest 14 days.</sub>
 <!-- TRAFFIC_STATS_END -->
 
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
