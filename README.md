@@ -121,11 +121,13 @@
 
 <h2 align="center"><img src="assets/readme/heading_security.svg" width="100%" alt="Проверка безопасности — анимированный заголовок"></h2>
 
-<p align="center">
-  <a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-проверка%20файлов-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal — проверка файлов"></a>
-</p>
+<!-- VT_REPORT_START -->
+| Релиз | Файл | Результат | Проверено | SHA-256 |
+|---|---|---:|---|---|
+| [v0.5.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe) | ⚠️ **3 + 0** (3/68) · [Отчёт](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) | 2026-12-13 12:54 UTC | `e713cedbb983b58c…` |
 
-🔍 Сборки проекта проверяются через [VirusTotal](https://www.virustotal.com). Отчёты и контрольные суммы SHA-256 будут публиковаться в [истории проверок](docs/VIRUSTOTAL.md) после появления новой сборки в репозитории и выполнения проверки. ✅
+<sub>3 — обнаружения Malicious, 0 — Suspicious. Откройте отчёт для подробностей и сверяйте SHA-256 своего файла.</sub>
+<!-- VT_REPORT_END -->
 
 <h2 align="center"><img src="assets/readme/heading_support.svg" width="100%" alt="Поддержать автора — анимированный заголовок"></h2>
 
