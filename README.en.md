@@ -11,7 +11,18 @@
   <a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-475569?style=for-the-badge" alt="Русский"></a>
   <a href="README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7-English-2563EB?style=for-the-badge" alt="English"></a>
   <a href="README.uk.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%A6-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-475569?style=for-the-badge" alt="Українська"></a>
-</p>\n\n<h2 align="center">⭐ Project rating</h2>\n\n<p align="center">\n  <a href="https://github.com/THEIGOREK/BusVoice-Project/stargazers"><img src="https://img.shields.io/github/stars/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>\n  <a href="https://github.com/THEIGOREK/BusVoice-Project/network/members"><img src="https://img.shields.io/github/forks/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Forks" alt="GitHub forks"></a>\n  <a href="https://github.com/THEIGOREK/BusVoice-Project/watchers"><img src="https://img.shields.io/github/watchers/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Watchers" alt="GitHub watchers"></a>\n</p>\n\n<p align="center"><sub>Stars show community support for the project. Click the badge to leave a star.</sub></p>\n
+</p>
+
+<h2 align="center">⭐ Project rating</h2>
+
+<p align="center">
+  <a href="https://github.com/THEIGOREK/BusVoice-Project/stargazers"><img src="https://img.shields.io/github/stars/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
+  <a href="https://github.com/THEIGOREK/BusVoice-Project/network/members"><img src="https://img.shields.io/github/forks/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Forks" alt="GitHub forks"></a>
+  <a href="https://github.com/THEIGOREK/BusVoice-Project/watchers"><img src="https://img.shields.io/github/watchers/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Watchers" alt="GitHub watchers"></a>
+</p>
+
+<p align="center"><sub>Stars show community support for the project. Click the badge to leave a star.</sub></p>
+
 
 🗣️ Neural voices · 🔊 in-game announcements · 🗺️ custom routes and MP3 · 🎨 seasonal themes · 🔄 one-click updates
 
@@ -104,7 +115,9 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 
 <p align="center"><img src="assets/readme/statistics-banner.svg" alt="Statistics of the project" width="100%"></p>
 
-<!-- TRAFFIC_STATS_START -->\n| 👀 Repository page views (14 days) | Waiting for TRAFFIC_TOKEN setup | — unique visitors |\n| 🔁 Source code clones (14 days) | Waiting for TRAFFIC_TOKEN setup | — unique cloners |\n\n<sub>Views are visits to the repository page; clones are copies of the source code via Git, not EXE downloads. GitHub data is refreshed daily and covers the latest 14 days.</sub>\n<!-- TRAFFIC_STATS_END -->
+<!-- TRAFFIC_STATS_START -->
+| Metric | Value | Details |\n|---|---:|---|\n| ⬇️ Total EXE downloads | **9** | From release asset statistics |\n| v0.6.0 | 5 | EXE downloads |\n| v0.5.2 | 3 | EXE downloads |\n| v0.5.1 | 1 | EXE downloads |\n| 👀 Repository page views (14 days) | Waiting for TRAFFIC_TOKEN | Unique visitors will appear after setup |\n| 🔁 Source code clones (14 days) | Waiting for TRAFFIC_TOKEN | Unique cloners will appear after setup |\n\n<sub>Views are visits to the repository page; clones are copies of the source code via Git, not EXE downloads. After the GitHub token is connected, these metrics will update daily and show the latest 14 days.</sub>
+<!-- TRAFFIC_STATS_END -->
 
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
 <p align="center"><img src="screen_donate.jpg" alt="Support development" width="88%"></p>
