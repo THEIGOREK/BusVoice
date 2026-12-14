@@ -13,7 +13,7 @@
   <a href="README.uk.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%A6-%D0%A3%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D1%81%D1%8C%D0%BA%D0%B0-475569?style=for-the-badge" alt="Українська"></a>
 </p>
 
-<h2 align="center">⭐ Project rating</h2>
+<h2 align="center"><img src="assets/readme/heading_rating_en.svg" width="100%" alt="Project rating — festive banner"></h2>
 
 <p align="center">
   <a href="https://github.com/THEIGOREK/BusVoice-Project/stargazers"><img src="https://img.shields.io/github/stars/THEIGOREK/BusVoice-Project?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
