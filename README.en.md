@@ -87,9 +87,14 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 **🐛 How do I report a bug or suggest an improvement?** Create an [issue](https://github.com/THEIGOREK/BusVoice-Project/issues). Feedback is welcome!
 
 <h2 align="center"><img src="assets/readme/en/heading_security.svg" width="100%" alt="Security check"></h2>
-<p align="center"><a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-file%20scanning-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal"></a></p>
 
-Builds are scanned with [VirusTotal](https://www.virustotal.com). Reports and SHA-256 checksums will be published in the [scan history](docs/VIRUSTOTAL.md) after a new build is added and the scan is completed. ✅
+<!-- VT_REPORT_START -->
+| Release | File | VirusTotal result | Scanned | SHA-256 |
+|---|---|---:|---|---|
+| [v0.5.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe) | ⚠️ **3 + 0** (3/68) · [Report](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) | 2026-12-13 12:54 UTC | `e713cedbb983b58c…` |
+
+<sub>3 malicious detections, 0 suspicious. Open the report for details and compare the SHA-256 with your downloaded file.</sub>
+<!-- VT_REPORT_END -->
 
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
 <p align="center"><img src="screen_donate.jpg" alt="Support development" width="88%"></p>
