@@ -13,10 +13,11 @@ import requests
 ROOT = Path(__file__).resolve().parents[2]
 REPO = os.environ["GITHUB_REPOSITORY"]
 TAG = os.environ.get("RELEASE_TAG", "").strip()
+SCAN_ALL = os.environ.get("SCAN_ALL_RELEASES", "").lower() == "true"
 GH_TOKEN = os.environ.get("GITHUB_TOKEN", "")
 VT_KEY = os.environ.get("VIRUSTOTAL_API_KEY", "")
-if not TAG:
-    raise SystemExit("Missing release tag.")
+if not TAG and not SCAN_ALL:
+    raise SystemExit("Missing release tag. Set SCAN_ALL_RELEASES=true to scan all published releases.")
 if not VT_KEY:
     raise SystemExit("Add the VIRUSTOTAL_API_KEY Actions secret to this repository.")
 
@@ -33,15 +34,21 @@ def vt_request(method, url, **kwargs):
         raise RuntimeError("VirusTotal HTTP " + str(response.status_code) + ": " + response.text[:500])
     return response.json()
 
-release_response = gh.get(f"{GH}/repos/{REPO}/releases/tags/{TAG}", timeout=60)
-release_response.raise_for_status()
-release = release_response.json()
-release_url = release["html_url"]
-assets = release.get("assets", [])
-if not assets:
-    raise SystemExit("No files found in release " + TAG)
+if SCAN_ALL:
+    release_response = gh.get(f"{GH}/repos/{REPO}/releases?per_page=100", timeout=60)
+    release_response.raise_for_status()
+    releases = [r for r in release_response.json() if not r.get("draft", False)]
+else:
+    release_response = gh.get(f"{GH}/repos/{REPO}/releases/tags/{TAG}", timeout=60)
+    release_response.raise_for_status()
+    releases = [release_response.json()]
 
-def scan(asset):
+if not releases:
+    raise SystemExit("No published releases found.")
+
+
+
+def scan(asset, release):
     name = asset["name"]
     tmp = ROOT / ".virustotal-upload.tmp"
     response = requests.get(asset["browser_download_url"], stream=True, timeout=240)
@@ -151,16 +158,19 @@ history = history_path.read_text(encoding="utf-8")
 records = load_records(history)
 scanned = []
 errors = []
-for asset in assets:
+for release in releases:
+  release_tag = release["tag_name"]
+  TAG = release_tag
+  for asset in release.get("assets", []):
     try:
-        item = scan(asset)
+        item = scan(asset, release)
         records = [r for r in records if not (r.get("tag") == item["tag"] and r.get("name") == item["name"])]
         records.append(item)
         scanned.append(item)
-        print("Scanned " + asset["name"] + ": " + str(item["malicious"]) + " malicious, " + str(item["suspicious"]) + " suspicious")
+        print("Scanned " + release_tag + "/" + asset["name"] + ": " + str(item["malicious"]) + " malicious, " + str(item["suspicious"]) + " suspicious")
     except Exception as exc:
-        errors.append(asset["name"] + ": " + str(exc))
-        print("::error::" + asset["name"] + ": " + str(exc))
+        errors.append(release_tag + "/" + asset["name"] + ": " + str(exc))
+        print("::error::" + release_tag + "/" + asset["name"] + ": " + str(exc))
 
 if not scanned:
     raise SystemExit("No files were successfully scanned. " + " | ".join(errors))
