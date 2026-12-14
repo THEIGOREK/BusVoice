@@ -38,19 +38,25 @@ updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 blocks = {
     "README.md": (
-        f"| 👀 Просмотры страницы проекта (14 дней) | **{views:,}** | **{unique_views:,}** уникальных посетителей |\n"
-        f"| 🔁 Клонирования исходного кода (14 дней) | **{clones:,}** | **{unique_clones:,}** уникальных клонирований |\n\n"
-        f"<sub>Данные GitHub за последние 14 дней. Просмотры — открытия страницы репозитория; клонирования — копирования исходного кода через Git, не скачивания EXE. Обновлено: {updated}.</sub>"
+        "| **Показатель** | **За последние 14 дней** | **Уникальные** |\\n"
+        "|:---|---:|---:|\\n"
+        f"| 👀 Просмотры страницы проекта | **{views:,}** | **{unique_views:,}** посетителей |\\n"
+        f"| 🔁 Клонирования исходного кода | **{clones:,}** | **{unique_clones:,}** клонирований |\\n\\n"
+        f"<sub>Просмотры — открытия страницы репозитория; клонирования — копирования исходного кода через Git, а не скачивания EXE. Данные GitHub обновляются ежедневно. Обновлено: {updated} UTC.</sub>"
     ),
     "README.en.md": (
-        f"| 👀 Repository page views (14 days) | **{views:,}** | **{unique_views:,}** unique visitors |\n"
-        f"| 🔁 Source code clones (14 days) | **{clones:,}** | **{unique_clones:,}** unique cloners |\n\n"
-        f"<sub>GitHub data for the last 14 days. Views are repository page visits; clones are copies of the source code via Git, not EXE downloads. Updated: {updated}.</sub>"
+        "| **Metric** | **Last 14 days** | **Unique** |\\n"
+        "|:---|---:|---:|\\n"
+        f"| 👀 Repository page views | **{views:,}** | **{unique_views:,}** visitors |\\n"
+        f"| 🔁 Source code clones | **{clones:,}** | **{unique_clones:,}** cloners |\\n\\n"
+        f"<sub>Views are visits to the repository page; clones are copies of the source code via Git, not EXE downloads. GitHub data is refreshed daily. Updated: {updated} UTC.</sub>"
     ),
     "README.uk.md": (
-        f"| 👀 Перегляди сторінки проєкту (14 днів) | **{views:,}** | **{unique_views:,}** унікальних відвідувачів |\n"
-        f"| 🔁 Клонування вихідного коду (14 днів) | **{clones:,}** | **{unique_clones:,}** унікальних клонувань |\n\n"
-        f"<sub>Дані GitHub за останні 14 днів. Перегляди — відкриття сторінки репозиторію; клонування — копіювання вихідного коду через Git, а не завантаження EXE. Оновлено: {updated}.</sub>"
+        "| **Показник** | **За останні 14 днів** | **Унікальні** |\\n"
+        "|:---|---:|---:|\\n"
+        f"| 👀 Перегляди сторінки проєкту | **{views:,}** | **{unique_views:,}** відвідувачів |\\n"
+        f"| 🔁 Клонування вихідного коду | **{clones:,}** | **{unique_clones:,}** клонувань |\\n\\n"
+        f"<sub>Перегляди — відкриття сторінки репозиторію; клонування — копіювання вихідного коду через Git, а не завантаження EXE. Дані GitHub оновлюються щодня. Оновлено: {updated} UTC.</sub>"
     ),
 }
 
