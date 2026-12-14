@@ -136,7 +136,8 @@ def table(records, lang):
             f"| {row['checked']} "
             f"| [{row['sha256'][:18]}…]({row['report_url']}) |"
         )
-    return "\n".join(rows)
+    history_link = {"ru": "[Полная история проверок и инструкции](docs/VIRUSTOTAL.md)", "en": "[Full scan history and instructions](docs/VIRUSTOTAL.md)", "uk": "[Повна історія перевірок та інструкції](docs/VIRUSTOTAL.md)"}[lang]
+    return "\n".join(rows) + "\n\n" + history_link
 
 def replace_block(text, start, end, body):
     pattern = re.compile(re.escape(start) + r".*?" + re.escape(end), re.S)
