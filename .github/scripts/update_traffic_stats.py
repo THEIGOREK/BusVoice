@@ -38,25 +38,28 @@ updated = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
 
 blocks = {
     "README.md": (
-        "| **Показатель** | **За последние 14 дней** | **Уникальные** |\n"
-        "|:---|---:|---:|\n"
-        f"| 👀 Просмотры страницы проекта | **{views:,}** | **{unique_views:,}** посетителей |\n"
-        f"| 🔁 Клонирования исходного кода | **{clones:,}** | **{unique_clones:,}** клонирований |\n\n"
-        f"<sub>Просмотры — открытия страницы репозитория; клонирования — копирования исходного кода через Git, а не скачивания EXE. Данные GitHub обновляются ежедневно. Обновлено: {updated} UTC.</sub>"
+        "| **Показатель** | **Значение** | **Период / подробности** |\n"
+        "|:---|---:|:---|\n"
+        f"| ⬇️ Скачивания EXE всего | **{total_exe_downloads:,}** | За всё время · {release_breakdown_ru} |\n"
+        f"| 👀 Просмотры страницы проекта | **{views:,}** | За 14 дней · {unique_views:,} уникальных посетителей |\n"
+        f"| 🔁 Клонирования исходного кода | **{clones:,}** | За 14 дней · {unique_clones:,} уникальных клонирований |\n\n"
+        f"<sub>Скачивания считаются по EXE-файлам всех опубликованных релизов. Просмотры — открытия страницы репозитория; клонирования — копирования исходного кода через Git. Данные GitHub обновляются ежедневно. Обновлено: {updated} UTC.</sub>"
     ),
     "README.en.md": (
-        "| **Metric** | **Last 14 days** | **Unique** |\n"
-        "|:---|---:|---:|\n"
-        f"| 👀 Repository page views | **{views:,}** | **{unique_views:,}** visitors |\n"
-        f"| 🔁 Source code clones | **{clones:,}** | **{unique_clones:,}** cloners |\n\n"
-        f"<sub>Views are visits to the repository page; clones are copies of the source code via Git, not EXE downloads. GitHub data is refreshed daily. Updated: {updated} UTC.</sub>"
+        "| **Metric** | **Value** | **Period / details** |\n"
+        "|:---|---:|:---|\n"
+        f"| ⬇️ Total EXE downloads | **{total_exe_downloads:,}** | All time · {release_breakdown_en} |\n"
+        f"| 👀 Repository page views | **{views:,}** | Last 14 days · {unique_views:,} unique visitors |\n"
+        f"| 🔁 Source code clones | **{clones:,}** | Last 14 days · {unique_clones:,} unique cloners |\n\n"
+        f"<sub>Downloads count EXE assets across all published releases. Views are repository page visits; clones are copies of the source code via Git. GitHub data is refreshed daily. Updated: {updated} UTC.</sub>"
     ),
     "README.uk.md": (
-        "| **Показник** | **За останні 14 днів** | **Унікальні** |\n"
-        "|:---|---:|---:|\n"
-        f"| 👀 Перегляди сторінки проєкту | **{views:,}** | **{unique_views:,}** відвідувачів |\n"
-        f"| 🔁 Клонування вихідного коду | **{clones:,}** | **{unique_clones:,}** клонувань |\n\n"
-        f"<sub>Перегляди — відкриття сторінки репозиторію; клонування — копіювання вихідного коду через Git, а не завантаження EXE. Дані GitHub оновлюються щодня. Оновлено: {updated} UTC.</sub>"
+        "| **Показник** | **Значення** | **Період / подробиці** |\n"
+        "|:---|---:|:---|\n"
+        f"| ⬇️ Завантаження EXE загалом | **{total_exe_downloads:,}** | За весь час · {release_breakdown_uk} |\n"
+        f"| 👀 Перегляди сторінки проєкту | **{views:,}** | За 14 днів · {unique_views:,} унікальних відвідувачів |\n"
+        f"| 🔁 Клонування вихідного коду | **{clones:,}** | За 14 днів · {unique_clones:,} унікальних клонувань |\n\n"
+        f"<sub>Завантаження рахуються за EXE-файлами всіх опублікованих релізів. Перегляди — відкриття сторінки репозиторію; клонування — копіювання вихідного коду через Git. Дані GitHub оновлюються щодня. Оновлено: {updated} UTC.</sub>"
     ),
 }
 
