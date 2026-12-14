@@ -79,7 +79,17 @@ def scan(asset):
             time.sleep(10)
         else:
             raise RuntimeError("Analysis timed out for " + name)
-        report = vt_request("GET", file_url)
+        report = None
+        for _ in range(12):
+            indexed = vt.get(file_url, timeout=90)
+            if indexed.status_code == 200:
+                report = indexed.json()
+                break
+            if indexed.status_code != 404:
+                raise RuntimeError("VirusTotal report lookup failed: " + indexed.text[:500])
+            time.sleep(5)
+        if report is None:
+            raise RuntimeError("VirusTotal analysis completed but the file report is not indexed yet: " + name)
 
     tmp.unlink(missing_ok=True)
     stats = report.get("data", {}).get("attributes", {}).get("last_analysis_stats", {})
