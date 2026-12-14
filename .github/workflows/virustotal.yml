@@ -42,7 +42,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VIRUSTOTAL_API_KEY: ${{ secrets.VIRUSTOTAL_API_KEY || secrets.VT_API_KEY }}
           RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
-          SCAN_ALL_RELEASES: ${{ inputs.all_releases && 'true' || 'false' }}
+          SCAN_ALL_RELEASES: ${{ (github.event_name == 'push' || inputs.all_releases) && 'true' || 'false' }}
         run: python .github/scripts/update_virustotal.py
       - name: Commit updated VirusTotal history
         if: always()
