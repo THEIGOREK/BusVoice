@@ -110,10 +110,10 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 | v0.6.0 | 5 |
 | v0.5.2 | 3 |
 | v0.5.1 | 1 |
-| 👀 Repository views | GitHub Insights data |
-| 🔁 Repository clones | GitHub Insights data |
+| 👀 Project page views | Repository owner only |
+| 🔁 Source code clones (Git) | Repository owner only |
 
-<sub>Download counts come from GitHub release asset statistics. Views and clones are available to the repository owner under [Insights → Traffic](https://github.com/THEIGOREK/BusVoice-Project/graphs/traffic); GitHub shows the latest 14 days.</sub>
+<sub>**What these metrics mean:** views count visits to the repository page; clones count how often the source code is copied to a computer using Git (this is not an EXE download). GitHub makes these two metrics available only to the repository owner under [Insights → Traffic](https://github.com/THEIGOREK/BusVoice-Project/graphs/traffic), for the latest 14 days. Exact values are therefore not displayed publicly here. EXE downloads are counted separately from release asset statistics.</sub>
 
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
 <p align="center"><img src="screen_donate.jpg" alt="Support development" width="88%"></p>
