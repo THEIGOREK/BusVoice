@@ -100,7 +100,7 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 
 
 
-<h2 align="center">📊 📊 Project statistics</h2>
+<p align="center"><img src="assets/readme/statistics-banner.svg" alt="Statistics of the project" width="100%"></p>
 
 | Metric | Value |
 |---|---:|
