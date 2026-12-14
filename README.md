@@ -139,11 +139,6 @@ BusVoice PROJECT — бесплатный проект, который разв�
 - 💳 [На Банковскую карту РФ](https://finance.ozon.ru/apps/sbp/ozonbankpay/019d7034-8849-7d34-b347-e2f3e74814d8)
 
 <h2 align="center"><img src="assets/readme/heading_contact.svg" width="100%" alt="Связь — анимированный заголовок"></h2>
-
-<p align="center">
-  <img src="assets/readme/social_holiday.svg" alt="Новогодняя гирлянда BusVoice PROJECT" width="100%">
-</p>
-
 <p align="center">
   <img src="logo_256.png" alt="Логотип BusVoice PROJECT" width="112">
 </p>
