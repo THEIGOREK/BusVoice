@@ -6,9 +6,14 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: Release tag to scan (for example v0.5.1)
-        required: true
+        description: Release tag to scan (ignored when scanning all releases)
+        required: false
         type: string
+      all_releases:
+        description: Scan every published release and rebuild full history
+        required: false
+        default: true
+        type: boolean
 
 permissions:
   contents: write
@@ -32,6 +37,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           VIRUSTOTAL_API_KEY: ${{ secrets.VIRUSTOTAL_API_KEY }}
           RELEASE_TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          SCAN_ALL_RELEASES: ${{ inputs.all_releases && 'true' || 'false' }}
         run: python .github/scripts/update_virustotal.py
       - name: Commit updated VirusTotal history
         if: always()
@@ -40,5 +46,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add README.md README.en.md README.uk.md docs/VIRUSTOTAL.md
           if git diff --cached --quiet; then echo 'No VirusTotal table changes.'; exit 0; fi
-          git commit -m "Update VirusTotal scan results for ${{ github.event.release.tag_name || inputs.tag }}"
+          git commit -m "Update VirusTotal scan results for ${{ github.event.release.tag_name || inputs.tag || 'all releases' }}"
           git push
