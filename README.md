@@ -141,18 +141,22 @@ BusVoice PROJECT — бесплатный проект, который разв�
 <h2 align="center"><img src="assets/readme/heading_contact.svg" width="100%" alt="Связь — анимированный заголовок"></h2>
 
 <p align="center">
+  <img src="assets/readme/social_holiday.svg" alt="Новогодняя гирлянда BusVoice PROJECT" width="100%">
+</p>
+
+<p align="center">
   <img src="logo_256.png" alt="Логотип BusVoice PROJECT" width="112">
 </p>
 
 <p align="center">
   <a href="https://t.me/the_ig0rek">
-    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+    <img src="https://img.shields.io/badge/%F0%9F%8E%84_Telegram-168bd2?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
   </a>
   <a href="https://www.youtube.com/@THEIGOREK">
-    <img src="https://img.shields.io/badge/YouTube-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+    <img src="https://img.shields.io/badge/%E2%AD%90_YouTube-e52549?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
   </a>
   <a href="https://vk.ru/the_igorek">
-    <img src="https://img.shields.io/badge/VK-0077FF?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
+    <img src="https://img.shields.io/badge/%E2%9D%84_VK-2477df?style=for-the-badge&logo=vk&logoColor=white" alt="VK">
   </a>
 </p>
 
