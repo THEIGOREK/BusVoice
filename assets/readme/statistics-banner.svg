@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Статистика проекта</title><desc id="desc">Зимний праздничный баннер с графиком роста и огнями.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06142e"/><stop offset=".55" stop-color="#111b49"/><stop offset="1" stop-color="#281044"/></linearGradient>
+ <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#9deaff"/><stop offset="1" stop-color="#9b7cff"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff4b0"/><stop offset="1" stop-color="#ff9d35"/></linearGradient>
+ <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#52e8ff"/><stop offset="1" stop-color="#6545ff"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="stars" width="90" height="65" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#fff" opacity=".8"/><circle cx="60" cy="40" r="1" fill="#a8eaff"/><path d="M34 22v8m-4-4h8" stroke="#fff" opacity=".7"/></pattern>
+</defs>
+<rect width="1200" height="300" rx="28" fill="url(#bg)"/><rect width="1200" height="300" rx="28" fill="url(#stars)"/>
+<path d="M0 40Q170 82 340 30T680 36T1200 26" fill="none" stroke="#ffcf69" stroke-width="3" opacity=".8"/>
+<g filter="url(#glow)" fill="#ffd46a"><circle cx="95" cy="48" r="7"/><circle cx="220" cy="58" r="6"/><circle cx="355" cy="37" r="8"/><circle cx="845" cy="37" r="7"/><circle cx="1000" cy="40" r="6"/><circle cx="1125" cy="31" r="8"/></g>
+<g fill="none" stroke="#bcecff" stroke-width="3" opacity=".9"><path d="M40 190l45-76 45 76M78 150h16M1070 196l42-72 42 72M1100 158h22"/></g>
+<g transform="translate(135 105)" filter="url(#glow)"><rect x="0" y="95" width="48" height="65" rx="7" fill="url(#bar)"/><rect x="62" y="62" width="48" height="98" rx="7" fill="url(#bar)"/><rect x="124" y="24" width="48" height="136" rx="7" fill="url(#bar)"/><path d="M-4 82L58 42 112 18 174 -16" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/><path d="M151 -17l25 1-7 25" fill="none" stroke="#ffe49a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g text-anchor="middle" font-family="Arial, sans-serif" font-weight="800">
+ <text x="690" y="139" font-size="65" letter-spacing="3" fill="url(#ice)" stroke="#fff" stroke-opacity=".35" stroke-width="1">СТАТИСТИКА</text>
+ <text x="690" y="210" font-size="53" letter-spacing="8" fill="url(#gold)">ПРОЕКТА</text>
+</g>
+<path d="M445 231H935" stroke="#6deaff" stroke-width="3" opacity=".8" filter="url(#glow)"/>
+<g fill="#eafaff" opacity=".95"><circle cx="470" cy="252" r="3"/><circle cx="520" cy="270" r="2"/><circle cx="905" cy="255" r="3"/><circle cx="970" cy="229" r="2"/><circle cx="300" cy="250" r="2"/></g>
+<g transform="translate(1020 95)" filter="url(#glow)"><circle cx="55" cy="55" r="49" fill="#142653" stroke="#d7f6ff" stroke-width="4"/><path d="M27 72h56M34 72V53h14v19M55 72V39h14v33M76 72V25h12v47" fill="none" stroke="#ffd36c" stroke-width="6" stroke-linejoin="round"/><path d="M30 43l25-18 17-9 17-12" fill="none" stroke="#ffb64d" stroke-width="4"/></g>
+<g fill="none" stroke="#dff8ff" stroke-width="3" opacity=".75"><path d="M35 275q20-25 40 0t40 0M1080 278q20-25 40 0t40 0"/></g>
+</svg>
