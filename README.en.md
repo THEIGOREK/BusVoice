@@ -119,7 +119,7 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 | 👀 Repository page views (14 days) | **247** | **7** unique visitors |
 | 🔁 Source code clones (14 days) | **116** | **65** unique cloners |
 
-<sub>GitHub data for the last 14 days. Views are repository page visits; clones are copies of the source code via Git, not EXE downloads. Updated: 2026-12-14 13:48 UTC.</sub>
+<sub>GitHub data for the last 14 days. Views are repository page visits; clones are copies of the source code via Git, not EXE downloads. Updated: 2026-12-14 14:01 UTC.</sub>
 <!-- TRAFFIC_STATS_END -->
 
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
