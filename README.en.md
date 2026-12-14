@@ -98,6 +98,21 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 [Full scan history and instructions](docs/VIRUSTOTAL.md).
 <!-- VT_REPORT_END -->
 
+
+
+<h2 align="center">📊 📊 Project statistics</h2>
+
+| Metric | Value |
+|---|---:|
+| ⬇️ Total EXE downloads | **9** |
+| v0.6.0 | 5 |
+| v0.5.2 | 3 |
+| v0.5.1 | 1 |
+| 👀 Repository views | GitHub Insights data |
+| 🔁 Repository clones | GitHub Insights data |
+
+<sub>Download counts come from GitHub release asset statistics. Views and clones are available to the repository owner under [Insights → Traffic](https://github.com/THEIGOREK/BusVoice-Project/graphs/traffic); GitHub shows the latest 14 days.</sub>
+
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
 <p align="center"><img src="screen_donate.jpg" alt="Support development" width="88%"></p>
 
