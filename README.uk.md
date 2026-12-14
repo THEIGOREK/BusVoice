@@ -98,6 +98,21 @@
 [Повна історія перевірок та інструкції](docs/VIRUSTOTAL.md).
 <!-- VT_REPORT_END -->
 
+
+
+<h2 align="center">📊 📊 Статистика проєкту</h2>
+
+| Показник | Значення |
+|---|---:|
+| ⬇️ Завантаження EXE загалом | **9** |
+| v0.6.0 | 5 |
+| v0.5.2 | 3 |
+| v0.5.1 | 1 |
+| 👀 Перегляди репозиторію | Дані GitHub Insights |
+| 🔁 Клонування репозиторію | Дані GitHub Insights |
+
+<sub>Лічильники завантажень взято зі статистики Assets релізів GitHub. Перегляди та клонування доступні власнику в [Insights → Traffic](https://github.com/THEIGOREK/BusVoice-Project/graphs/traffic); GitHub показує статистику за останні 14 днів.</sub>
+
 <h2 align="center"><img src="assets/readme/uk/heading_support.svg" width="100%" alt="Підтримати автора"></h2>
 <p align="center"><img src="screen_donate.jpg" alt="Підтримка розробки" width="88%"></p>
 
