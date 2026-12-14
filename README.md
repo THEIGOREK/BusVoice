@@ -127,6 +127,8 @@
 | [v0.5.1](https://github.com/THEIGOREK/BusVoice-Project/releases/tag/v0.5.1) | [BusVoiceProject.exe](https://github.com/THEIGOREK/BusVoice-Project/releases/download/v0.5.1/BusVoiceProject.exe) | ⚠️ **3 + 0** (3/68) · [Отчёт](https://www.virustotal.com/gui/file/e713cedbb983b58c20835edcc0aba591a71cd981d9ec19f55c47a0def76f1649) | 2026-12-13 12:54 UTC | `e713cedbb983b58c…` |
 
 <sub>3 — обнаружения Malicious, 0 — Suspicious. Откройте отчёт для подробностей и сверяйте SHA-256 своего файла.</sub>
+
+[Полная история проверок и инструкции](docs/VIRUSTOTAL.md).
 <!-- VT_REPORT_END -->
 
 <h2 align="center"><img src="assets/readme/heading_support.svg" width="100%" alt="Поддержать автора — анимированный заголовок"></h2>
