@@ -26,7 +26,6 @@ gh = requests.Session()
 gh.headers.update({"Accept": "application/vnd.github+json", "Authorization": "Bearer " + GH_TOKEN})
 vt = requests.Session()
 vt.headers.update({"x-apikey": VT_KEY})
-SUPPORTED = {".exe", ".zip", ".msi", ".msix", ".dll"}
 
 def vt_request(method, url, **kwargs):
     response = vt.request(method, url, timeout=240, **kwargs)
@@ -38,9 +37,9 @@ release_response = gh.get(f"{GH}/repos/{REPO}/releases/tags/{TAG}", timeout=60)
 release_response.raise_for_status()
 release = release_response.json()
 release_url = release["html_url"]
-assets = [a for a in release.get("assets", []) if Path(a["name"]).suffix.lower() in SUPPORTED]
+assets = release.get("assets", [])
 if not assets:
-    raise SystemExit("No supported binary files found in release " + TAG)
+    raise SystemExit("No files found in release " + TAG)
 
 def scan(asset):
     name = asset["name"]
