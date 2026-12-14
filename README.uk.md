@@ -1,4 +1,9 @@
+<div align="center">
+
+![BusVoice PROJECT](banner_readme_1280x320.jpg)
+
 # 🚌 BusVoice PROJECT
+
 
 **🎙️ Автоматичне оголошення зупинок для гри openOMSI**
 
@@ -10,18 +15,18 @@
 
 🗣️ Нейроголоси · 🔊 озвучення безпосередньо в грі · 🗺️ власні маршрути та MP3 · 🎨 сезонне оформлення · 🔄 оновлення в один клік
 
-<sub>📌 Поточна версія: **v0.4.0** · 💻 Windows 10 / 11</sub>
+<sub>📌 Поточна версія: **v0.5.1** · 💻 Windows 10 / 11</sub>
 
 [⬇️ Завантажити останню версію](https://github.com/THEIGOREK/BusVoice-Project/releases/latest) · [🐛 Повідомити про помилку](https://github.com/THEIGOREK/BusVoice-Project/issues)
 
 ---
 
-## Про BusVoice PROJECT
+<h2 align="center"><img src="assets/readme/uk/heading_about.svg" width="100%" alt="Про BusVoice PROJECT"></h2>
 **BusVoice PROJECT** — безкоштовна програма для автоматичного оголошення зупинок в **openOMSI**. 🚌 Вона отримує дані безпосередньо з гри: коли автобус під'їжджає до зупинки, програма оголошує її назву, а після відправлення повідомляє наступну зупинку. На кінцевій звучить окрема фраза. 🔊
 
 <p align="center"><img src="screen_home.jpg" alt="Головне вікно BusVoice PROJECT" width="92%"></p>
 
-## Можливості
+<h2 align="center"><img src="assets/readme/uk/heading_features.svg" width="100%" alt="Можливості"></h2>
 - 🚌 **Автоматичні оголошення з гри** на основі телеметрії openOMSI.
 - 🗣️ **Нейроголоси Microsoft** українською, англійською та російською. Згенеровані фрази зберігаються локально й повторно використовуються.
 - 🔔 **Звуковий сигнал і фрази:** «Зупинка», «Наступна зупинка» та «Кінцева зупинка».
@@ -34,7 +39,7 @@
 
 <p align="center"><img src="themes.jpg" alt="Теми оформлення" width="96%"></p>
 
-## Завантаження та запуск
+<h2 align="center"><img src="assets/readme/uk/heading_download.svg" width="100%" alt="Завантаження та запуск"></h2>
 1. Відкрийте сторінку [останнього релізу](https://github.com/THEIGOREK/BusVoice-Project/releases/latest).
 2. Завантажте **BusVoiceProject.exe** з розділу Assets.
 3. Створіть папку, наприклад `C:\BusVoice`, і помістіть туди EXE.
@@ -42,7 +47,7 @@
 
 ✅ Встановлення не потрібне. Windows може показати попередження про невідомого видавця, оскільки застосунок не підписаний платним сертифікатом.
 
-## Як користуватися
+<h2 align="center"><img src="assets/readme/uk/heading_usage.svg" width="100%" alt="Як користуватися"></h2>
 1. Запустіть **openOMSI** та виберіть рейс — лінію й тур.
 2. Запустіть **BusVoice PROJECT**.
 3. Відкрийте **«Автооголошення»** та ввімкніть автоматичне оголошення зупинок за поточною телеметрією.
@@ -50,27 +55,27 @@
 
 <p align="center"><img src="screen_auto.jpg" alt="Автоматичне оголошення" width="90%"></p>
 
-## Власні маршрути й озвучення
+<h2 align="center"><img src="assets/readme/uk/heading_routes.svg" width="100%" alt="Власні маршрути й озвучення"></h2>
 У розділі **«Маршрути»** створюйте карту й маршрут, додавайте зупинки та призначайте їм власні MP3-файли. 🎵 Перетягніть аудіофайли у вікно програми — вони зіставляються за назвою. Якщо запису немає, зупинку озвучить вибраний голос.
 
 <p align="center"><img src="screen_routes.jpg" alt="Редактор маршрутів" width="90%"></p>
 
-## Голос і налаштування
+<h2 align="center"><img src="assets/readme/uk/heading_voice.svg" width="100%" alt="Голос і налаштування"></h2>
 Вибирайте мову й голос озвучення, налаштовуйте звук і поведінку програми. ⚙️ Для першої генерації нової фрази нейроголосом Microsoft потрібен інтернет; готові фрази зберігаються для подальшого використання.
 
 <p align="center"><img src="screen_settings.jpg" alt="Налаштування" width="90%"></p>
 
-## Оновлення програми
+<h2 align="center"><img src="assets/readme/uk/heading_updates.svg" width="100%" alt="Оновлення програми"></h2>
 Коли доступна нова версія, на кнопці **«Оновити»** з'являється червона крапка. 🔴 Відкрийте розділ оновлення та натисніть кнопку — програма завантажить оновлення й перезапуститься.
 
 <p align="center"><img src="screen_update.jpg" alt="Оновлення програми" width="90%"></p>
 
-## Оформлення
+<h2 align="center"><img src="assets/readme/uk/heading_appearance.svg" width="100%" alt="Оформлення"></h2>
 Обирайте сезонне, стандартне або святкове оформлення. ❄️ У святковій темі є декоративні вогники та снігопад; також доступний режим для кращої читабельності.
 
 <p align="center"><img src="screen_appearance.jpg" alt="Вибір оформлення" width="48%"> <img src="screen_holiday.jpg" alt="Святкова тема" width="48%"></p>
 
-## Поширені запитання
+<h2 align="center"><img src="assets/readme/uk/heading_faq.svg" width="100%" alt="Поширені запитання"></h2>
 <p align="center"><img src="screen_auto.jpg" alt="Автоматичні оголошення" width="88%"></p>
 
 **🔇 Зупинки не оголошуються.** Переконайтеся, що openOMSI запущена й у грі вибрано рейс. Перевірте зв'язок із грою в розділі **«Автооголошення»**.
@@ -81,12 +86,12 @@
 
 **🐛 Як повідомити про помилку чи запропонувати покращення?** Створіть [звернення в Issues](https://github.com/THEIGOREK/BusVoice-Project/issues). Будемо раді вашим відгукам!
 
-## Перевірка безпеки
+<h2 align="center"><img src="assets/readme/uk/heading_security.svg" width="100%" alt="Перевірка безпеки"></h2>
 <p align="center"><a href="https://www.virustotal.com"><img src="https://img.shields.io/badge/VirusTotal-перевірка%20файлів-394EFF?logo=virustotal&logoColor=white" alt="VirusTotal"></a></p>
 
 Збірки проєкту перевіряються через [VirusTotal](https://www.virustotal.com). Звіти та контрольні суми SHA-256 публікуватимуться в [історії перевірок](docs/VIRUSTOTAL.md) після появи нової збірки та завершення перевірки. ✅
 
-## Підтримати автора
+<h2 align="center"><img src="assets/readme/uk/heading_support.svg" width="100%" alt="Підтримати автора"></h2>
 <p align="center"><img src="screen_donate.jpg" alt="Підтримка розробки" width="88%"></p>
 
 BusVoice PROJECT — безкоштовний проєкт, який розвивається самостійно. 🛠️ Якщо програма вам корисна, ви можете підтримати її подальшу розробку. Будь-яка підтримка допомагає! ❤️
@@ -94,7 +99,7 @@ BusVoice PROJECT — безкоштовний проєкт, який розви�
 - 💲 [Підтримати через DonateX](https://donatex.gg/donate/theigorek)
 - 💳 [На банківську картку РФ](https://finance.ozon.ru/apps/sbp/ozonbankpay/019d7034-8849-7d34-b347-e2f3e74814d8)
 
-## Зв'язок
+<h2 align="center"><img src="assets/readme/uk/heading_contact.svg" width="100%" alt="Зв'язок"></h2>
 <p align="center"><img src="logo_256.png" alt="Логотип BusVoice PROJECT" width="112"></p>
 <p align="center">
 <a href="https://t.me/the_ig0rek"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
