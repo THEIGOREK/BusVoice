@@ -1,24 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-<title id="title">Статистика проекта</title><desc id="desc">Зимний праздничный баннер с графиком роста и огнями.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150" role="img" aria-labelledby="title desc">
+<title id="title">Статистика проекта</title><desc id="desc">Компактный зимний баннер статистики с графиком и праздничными огнями.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#06142e"/><stop offset=".55" stop-color="#111b49"/><stop offset="1" stop-color="#281044"/></linearGradient>
- <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".48" stop-color="#9deaff"/><stop offset="1" stop-color="#9b7cff"/></linearGradient>
- <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff4b0"/><stop offset="1" stop-color="#ff9d35"/></linearGradient>
- <linearGradient id="bar" x2="0" y2="1"><stop stop-color="#52e8ff"/><stop offset="1" stop-color="#6545ff"/></linearGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <pattern id="stars" width="90" height="65" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.5" fill="#fff" opacity=".8"/><circle cx="60" cy="40" r="1" fill="#a8eaff"/><path d="M34 22v8m-4-4h8" stroke="#fff" opacity=".7"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020d18"/><stop offset=".48" stop-color="#06251f"/><stop offset="1" stop-color="#07182a"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#fff1b5"/><stop offset=".5" stop-color="#c49343"/><stop offset="1" stop-color="#fff0b0"/></linearGradient>
+ <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#a8eaff"/><stop offset="1" stop-color="#7f9dff"/></linearGradient>
+ <radialGradient id="red"><stop stop-color="#ff354f" stop-opacity=".9"/><stop offset="1" stop-color="#ff354f" stop-opacity="0"/></radialGradient>
+ <radialGradient id="yellow"><stop stop-color="#fff1a8"/><stop offset="1" stop-color="#ffc84b" stop-opacity="0"/></radialGradient>
+ <radialGradient id="green"><stop stop-color="#58ffbd"/><stop offset="1" stop-color="#58ffbd" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="1200" height="300" rx="28" fill="url(#bg)"/><rect width="1200" height="300" rx="28" fill="url(#stars)"/>
-<path d="M0 40Q170 82 340 30T680 36T1200 26" fill="none" stroke="#ffcf69" stroke-width="3" opacity=".8"/>
-<g filter="url(#glow)" fill="#ffd46a"><circle cx="95" cy="48" r="7"/><circle cx="220" cy="58" r="6"/><circle cx="355" cy="37" r="8"/><circle cx="845" cy="37" r="7"/><circle cx="1000" cy="40" r="6"/><circle cx="1125" cy="31" r="8"/></g>
-<g fill="none" stroke="#bcecff" stroke-width="3" opacity=".9"><path d="M40 190l45-76 45 76M78 150h16M1070 196l42-72 42 72M1100 158h22"/></g>
-<g transform="translate(135 105)" filter="url(#glow)"><rect x="0" y="95" width="48" height="65" rx="7" fill="url(#bar)"/><rect x="62" y="62" width="48" height="98" rx="7" fill="url(#bar)"/><rect x="124" y="24" width="48" height="136" rx="7" fill="url(#bar)"/><path d="M-4 82L58 42 112 18 174 -16" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/><path d="M151 -17l25 1-7 25" fill="none" stroke="#ffe49a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
-<g text-anchor="middle" font-family="Arial, sans-serif" font-weight="800">
- <text x="690" y="139" font-size="65" letter-spacing="3" fill="url(#ice)" stroke="#fff" stroke-opacity=".35" stroke-width="1">СТАТИСТИКА</text>
- <text x="690" y="210" font-size="53" letter-spacing="8" fill="url(#gold)">ПРОЕКТА</text>
+<rect x="2" y="2" width="996" height="146" rx="22" fill="url(#bg)" stroke="url(#gold)" stroke-width="2.5"/>
+<rect x="8" y="8" width="984" height="134" rx="17" fill="none" stroke="#fff4d5" stroke-opacity=".22"/>
+<g fill="#071c1b"><path d="M18 146L48 75l30 71zM32 113l16-38 16 38zM925 146l29-69 30 69zM938 116l16-38 16 38z"/></g>
+<path d="M20 17Q120 83 240 25T480 25T720 25T980 17" fill="none" stroke="#c5a66b" stroke-width="1.5"/>
+<g filter="url(#glow)">
+ <circle cx="120" cy="50" r="20" fill="url(#red)"><animate attributeName="opacity" values=".4;1;.4" dur="1.5s" repeatCount="indefinite"/></circle><circle cx="120" cy="50" r="6" fill="#ff4357"><animate attributeName="fill" values="#ff4357;#ffd1d6;#ff4357" dur="1.5s" repeatCount="indefinite"/></circle>
+ <circle cx="250" cy="61" r="20" fill="url(#yellow)"><animate attributeName="opacity" values=".4;1;.4" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="250" cy="61" r="6" fill="#ffe59a"><animate attributeName="fill" values="#ffe59a;#fff;#ffe59a" dur="1.8s" repeatCount="indefinite"/></circle>
+ <circle cx="380" cy="48" r="20" fill="url(#green)"><animate attributeName="opacity" values=".4;1;.4" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="380" cy="48" r="6" fill="#55efad"><animate attributeName="fill" values="#55efad;#d0ffec;#55efad" dur="1.6s" repeatCount="indefinite"/></circle>
+ <circle cx="620" cy="48" r="20" fill="url(#yellow)"><animate attributeName="opacity" values=".4;1;.4" dur="1.4s" repeatCount="indefinite"/></circle><circle cx="620" cy="48" r="6" fill="#ffe59a"><animate attributeName="fill" values="#ffe59a;#fff;#ffe59a" dur="1.4s" repeatCount="indefinite"/></circle>
+ <circle cx="750" cy="61" r="20" fill="url(#green)"><animate attributeName="opacity" values=".4;1;.4" dur="1.9s" repeatCount="indefinite"/></circle><circle cx="750" cy="61" r="6" fill="#55efad"><animate attributeName="fill" values="#55efad;#d0ffec;#55efad" dur="1.9s" repeatCount="indefinite"/></circle>
+ <circle cx="880" cy="50" r="20" fill="url(#red)"><animate attributeName="opacity" values=".4;1;.4" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="880" cy="50" r="6" fill="#ff4357"><animate attributeName="fill" values="#ff4357;#ffd1d6;#ff4357" dur="1.6s" repeatCount="indefinite"/></circle>
 </g>
-<path d="M445 231H935" stroke="#6deaff" stroke-width="3" opacity=".8" filter="url(#glow)"/>
-<g fill="#eafaff" opacity=".95"><circle cx="470" cy="252" r="3"/><circle cx="520" cy="270" r="2"/><circle cx="905" cy="255" r="3"/><circle cx="970" cy="229" r="2"/><circle cx="300" cy="250" r="2"/></g>
-<g transform="translate(1020 95)" filter="url(#glow)"><circle cx="55" cy="55" r="49" fill="#142653" stroke="#d7f6ff" stroke-width="4"/><path d="M27 72h56M34 72V53h14v19M55 72V39h14v33M76 72V25h12v47" fill="none" stroke="#ffd36c" stroke-width="6" stroke-linejoin="round"/><path d="M30 43l25-18 17-9 17-12" fill="none" stroke="#ffb64d" stroke-width="4"/></g>
-<g fill="none" stroke="#dff8ff" stroke-width="3" opacity=".75"><path d="M35 275q20-25 40 0t40 0M1080 278q20-25 40 0t40 0"/></g>
+<g transform="translate(48 75)" filter="url(#glow)"><rect x="0" y="36" width="22" height="24" rx="4" fill="#237e9b"/><rect x="30" y="23" width="22" height="37" rx="4" fill="#348cba"/><rect x="60" y="5" width="22" height="55" rx="4" fill="#705bd0"/><path d="M-3 29L28 13 58 0 88 -18" fill="none" stroke="#ffe49a" stroke-width="4" stroke-linecap="round"/><path d="M73 -18l15 0-3 15" fill="none" stroke="#ffe49a" stroke-width="4" stroke-linejoin="round"/></g>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" filter="url(#glow)">
+ <text x="520" y="111" font-size="54" letter-spacing="4" fill="url(#ice)">СТАТИСТИКА ПРОЕКТА</text>
+</g>
+<g transform="translate(880 83)" filter="url(#glow)"><circle cx="0" cy="0" r="34" fill="#142653" stroke="#d7f6ff" stroke-width="3"/><path d="M-20 15h40M-15 15V0h10v15M0 15V-9h10v24M15 15V-18h8v33" fill="none" stroke="#ffd36c" stroke-width="4" stroke-linejoin="round"/><path d="M-19 -9L-3 -21 10 -24 22 -33" fill="none" stroke="#ffb64d" stroke-width="3"/></g>
+<g fill="#fff" opacity=".8"><circle cx="170" cy="125" r="2"/><circle cx="300" cy="127" r="1.7"/><circle cx="690" cy="130" r="2"/><circle cx="810" cy="119" r="1.5"/></g>
 </svg>
