@@ -100,7 +100,7 @@
 
 
 
-<h2 align="center">📊 📊 Статистика проєкту</h2>
+<p align="center"><img src="assets/readme/statistics-banner.svg" alt="Statistics of the project" width="100%"></p>
 
 | Показник | Значення |
 |---|---:|
