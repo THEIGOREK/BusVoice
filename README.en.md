@@ -118,11 +118,11 @@ Choose a seasonal, standard or festive theme. ❄️ The festive theme includes 
 <!-- TRAFFIC_STATS_START -->
 | **Metric** | **Value** | **Period / details** |
 |:---|---:|:---|
-| ⬇️ Total EXE downloads | **22** | All time · v0.6.0: 14 · v0.5.2: 5 · v0.5.1: 3 |
+| ⬇️ Total EXE downloads | **35** | All time · v0.6.0: 27 · v0.5.2: 5 · v0.5.1: 3 |
 | 👀 Repository page views | **247** | Last 14 days · 7 unique visitors |
 | 🔁 Source code clones | **116** | Last 14 days · 65 unique cloners |
 
-<sub>Downloads count EXE assets across all published releases. Views are repository page visits; clones are copies of the source code via Git. GitHub data is refreshed daily. Updated: 2026-12-14 14:12 UTC.</sub>
+<sub>Downloads count EXE assets across all published releases. Views are repository page visits; clones are copies of the source code via Git. GitHub data is refreshed daily. Updated: 2026-12-16 02:23 UTC.</sub>
 <!-- TRAFFIC_STATS_END -->
 
 <h2 align="center"><img src="assets/readme/en/heading_support.svg" width="100%" alt="Support the developer"></h2>
